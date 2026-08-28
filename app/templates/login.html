@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Entrar · Vitral Intelligence{% endblock %}
+{% block authcontent %}
+<div class="auth-shell"><div class="auth-card compact">
+  <div class="auth-logo"><img src="/static/brand/vitral35.png" alt="Vitral 35 anos"><span>VITRAL INTELLIGENCE</span></div>{% if app_env == 'homologation' %}<div class="auth-env">AMBIENTE DE HOMOLOGAÇÃO</div>{% endif %}
+  <div class="auth-copy"><span class="eyebrow">ACESSO SEGURO</span><h1>Bem-vindo</h1><p>Entre para acessar sua carteira, visitas, vendas e inteligência comercial.</p></div>
+  {% if error %}<div class="alert error">{{ error }}</div>{% endif %}
+  <form method="post" class="form-stack">
+    <label>E-mail<input type="email" name="email" required autofocus></label>
+    <label>Senha<input type="password" name="password" required></label>
+    <button class="btn primary" type="submit">Entrar</button>
+  </form>
+</div></div>
+{% endblock %}

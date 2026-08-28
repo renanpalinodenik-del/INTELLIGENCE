@@ -1,0 +1,10 @@
+VITRAL INTELLIGENCE — PUBLICAÇÃO SIMPLIFICADA
+
+1. Projeto conectado ao GitHub.
+2. Supabase conectado pelo Vercel Marketplace.
+3. Confirme que POSTGRES_URL aparece em Environment Variables.
+4. Faça Redeploy.
+5. Abra a URL e crie o Administrador Master.
+
+NÃO é necessário criar APP_SECRET, APP_ENV ou COOKIE_SECURE para a homologação.
+O aplicativo detecta o Vercel, usa HTTPS/cookie seguro automaticamente e deriva o segredo de sessão da credencial PostgreSQL já injetada pelo Supabase.

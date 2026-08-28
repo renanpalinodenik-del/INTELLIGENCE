@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Visitas · Vitral Intelligence{% endblock %}
+{% block heading %}Visitas{% endblock %}
+{% block content %}
+<div class="grid-2 uneven">
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">REGISTRAR</span><h2>Nova visita</h2></div></div>
+<form method="post" action="/visits" class="form-grid">
+<label>Parceiro<select name="partner_id" required>{% for p in partners %}<option value="{{p.id}}">{{p.canonical_name}}</option>{% endfor %}</select></label>
+<label>Responsável<select name="staff_id" required>{% for s in staff %}{% if user.role!='seller' or user.staff_id==s.id %}<option value="{{s.id}}" {{'selected' if staff_id==s.id or user.staff_id==s.id else ''}}>{{s.name}}</option>{% endif %}{% endfor %}</select></label>
+<label>Data e hora<input type="datetime-local" name="occurred_at" value="{{now.strftime('%Y-%m-%dT%H:%M')}}" required></label>
+<label>Tipo<select name="visit_type"><option value="in_person">Presencial</option><option value="online">Online</option><option value="phone">Ligação estratégica</option></select></label>
+<label>Status<select name="status"><option value="completed">Realizada</option><option value="planned">Agendada</option></select></label>
+<label class="full">Observações<textarea name="notes" rows="3" placeholder="Contexto, próximos passos, percepção do relacionamento..."></textarea></label>
+<div class="full"><button class="btn primary" type="submit">Registrar visita</button></div>
+</form></div>
+<div class="card intelligence"><span class="spark">✦</span><h2>Regra de atribuição</h2><p>O projeto recebido no RD Station será vinculado à <strong>última visita anterior</strong>, desde que tenha entrado no mesmo mês ou no mês seguinte.</p><ul><li>Projeto anterior à visita: não atribui.</li><li>Duas visitas: usa a mais recente antes do projeto.</li><li>Vínculo de nome: somente após conciliação aprovada.</li></ul></div>
+</div>
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">{{month}}/{{year}}</span><h2>Histórico de visitas</h2></div></div><div class="table-wrap"><table><thead><tr><th>Data</th><th>Parceiro</th><th>Responsável</th><th>Tipo</th><th>Status</th><th>Observação</th><th></th></tr></thead><tbody>
+{% for v,p,s in items %}<tr><td>{{v.occurred_at.strftime('%d/%m/%Y %H:%M')}}</td><td><strong>{{p.canonical_name}}</strong></td><td>{{s.name}}</td><td>{{v.visit_type}}</td><td><span class="pill {{'good' if v.status=='completed' else 'bad'}}">{{v.status}}</span></td><td>{{v.notes or '—'}}</td><td><div class="row-actions">{% if v.status=='planned' and user.role in ['admin','manager','seller'] %}<form method="post" action="/visits/{{v.id}}/complete"><button class="link-btn">Concluir</button></form>{% endif %}{% if v.status!='cancelled' and user.role in ['admin','manager','seller'] %}<form method="post" action="/visits/{{v.id}}/cancel" onsubmit="return confirm('Cancelar este registro? O histórico será preservado na auditoria.')"><button class="link-btn danger">Cancelar</button></form>{% endif %}</div></td></tr>{% else %}<tr><td colspan="7"><div class="empty">Nenhuma visita registrada nesse período.</div></td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}

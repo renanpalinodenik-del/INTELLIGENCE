@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Auditoria · Vitral Intelligence{% endblock %}
+{% block heading %}Auditoria{% endblock %}
+{% block content %}
+<div class="toolbar card"><form method="get" class="filters inline"><label>Entidade<input name="entity_type" value="{{entity_type}}" placeholder="visit, partner..."></label><button class="btn">Filtrar</button></form><div class="smart-note"><span>⌁</span><div><strong>Nada crítico some</strong><small>Transferências, alterações de cadastro e cancelamentos ficam registrados.</small></div></div></div>
+<div class="card panel"><div class="table-wrap"><table><thead><tr><th>Data/hora</th><th>Usuário</th><th>Ação</th><th>Entidade</th><th>ID</th><th>Antes</th><th>Depois</th></tr></thead><tbody>{% for log,u in rows %}<tr><td>{{log.created_at.strftime('%d/%m/%Y %H:%M:%S')}}</td><td>{{u.name if u else 'Sistema'}}</td><td><strong>{{log.action}}</strong></td><td>{{log.entity_type}}</td><td>{{log.entity_id or '—'}}</td><td><code class="json-cell">{{log.before_json or '—'}}</code></td><td><code class="json-cell">{{log.after_json or '—'}}</code></td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}

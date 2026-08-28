@@ -1,0 +1,18 @@
+VITRAL INTELLIGENCE — VERCEL NATIVO (SEM DOCKER)
+=================================================
+
+IMPORTANTE: esta versão NÃO usa Dockerfile.vercel.
+O Vercel detecta FastAPI nativamente pelo arquivo index.py.
+
+1) Publique esta pasta/ZIP no Vercel.
+2) O primeiro deploy deve concluir mesmo antes do banco estar conectado.
+3) No projeto Vercel: Marketplace/Storage → Supabase → Connect/Create.
+   A integração injeta POSTGRES_URL automaticamente.
+4) Settings → Environment Variables → crie:
+      APP_SECRET = uma chave longa e aleatória (mínimo recomendado: 40+ caracteres)
+      APP_ENV = homologation
+5) Redeploy.
+6) Abra a URL e crie o Administrador Master.
+
+Se a tela disser “O aplicativo foi publicado. Falta concluir a configuração”,
+isso é esperado: conecte o Supabase e faça Redeploy.

@@ -1,0 +1,10 @@
+VITRAL INTELLIGENCE — VERCEL STORAGE PREFIX FIX
+
+Correção final de detecção do banco:
+- aceita POSTGRES_URL e demais nomes oficiais sem prefixo;
+- aceita prefixos do Vercel Marketplace, por exemplo STORAGE_POSTGRES_URL;
+- aceita POSTGRES_PRISMA_URL e POSTGRES_URL_NON_POOLING;
+- não expõe valores de credenciais.
+
+Não reconecte o Supabase e não crie variáveis manuais.
+Suba estes arquivos no GitHub e aguarde o deployment da branch main.

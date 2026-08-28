@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% block title %}Vitral Intelligence{% endblock %}</title>
+  <link rel="icon" type="image/png" href="/static/brand/vitral35.png">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+{% if user %}
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand brand-logo"><img src="/static/brand/vitral35_sidebar.png" alt="Vitral 35 anos"><span>VITRAL INTELLIGENCE</span></div>
+    <nav>
+      <a class="{{ 'active' if path.startswith('/dashboard') else '' }}" href="/dashboard"><span>◫</span>Visão executiva</a>
+      <a class="{{ 'active' if path.startswith('/portfolio') else '' }}" href="/portfolio"><span>◎</span>Carteiras</a>
+      <a class="{{ 'active' if path.startswith('/visits') else '' }}" href="/visits"><span>✓</span>Visitas</a>
+      <a class="{{ 'active' if path.startswith('/partners') else '' }}" href="/partners"><span>◇</span>Parceiros</a>
+      <a class="{{ 'active' if path.startswith('/sales') else '' }}" href="/sales"><span>↗</span>Vendas</a>
+      {% if user.role in ['admin','manager'] %}<a class="{{ 'active' if path.startswith('/rd') else '' }}" href="/rd"><span>⇄</span>RD Station</a>{% endif %}
+      {% if user.role == 'admin' %}<a class="{{ 'active' if path.startswith('/admin') else '' }}" href="/admin"><span>⚙</span>Painel de Controle</a>{% endif %}
+      {% if user.role in ['admin','manager'] %}<a class="{{ 'active' if path.startswith('/audit') else '' }}" href="/audit"><span>⌁</span>Auditoria</a>{% endif %}
+    </nav>
+    <div class="sidebar-foot">
+      <div class="user-badge"><div class="avatar">{{ user.name[0]|upper }}</div><div><strong>{{ user.name }}</strong><span>{{ user.role|upper }}</span></div></div>
+      <form method="post" action="/logout"><button class="link-btn">Sair</button></form>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div><span class="eyebrow">VITRAL INTELLIGENCE</span><h1>{% block heading %}Vitral Intelligence{% endblock %}</h1></div>
+      <div class="topbar-right">{% if app_env == 'homologation' %}<span class="env-badge">HOMOLOGAÇÃO</span>{% endif %}<span class="live-dot"></span> Base ativa</div>
+    </header>
+    <section class="content">{% block content %}{% endblock %}</section>
+  </main>
+</div>
+{% else %}
+  {% block authcontent %}{% endblock %}
+{% endif %}
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7549 @@
+{
+  "generated_at": "2026-08-25T10:57:00-03:00",
+  "source_file": "TABELAV2 120826 RENAN.xlsm",
+  "partners": [
+    {
+      "name": "FABIANO HAYASAKI",
+      "segment": "ARQUITETO",
+      "city": "BRAGANÇA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "BLUE CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "ALESSANDRA BARROS",
+      "segment": "ARQUITETO",
+      "city": "SERTÃOZINHO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "TÉKHTON",
+      "segment": "CONSTRUTORA",
+      "city": "TANABI",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "AYBA CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "FRONTEIRA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "PROARQ",
+      "segment": "CONSTRUTORA",
+      "city": "SANTOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "ALINE CARARETO",
+      "segment": "ARQUITETO",
+      "city": "FERNANDÓPOLIS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "GRT CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "CAMPINAS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "MARIANA MARAN",
+      "segment": "ARQUITETO",
+      "city": "AVARÉ",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "GEDIELSON",
+      "segment": "ARQUITETO",
+      "city": "IBITINGA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "LAHIS CHAIM",
+      "segment": "ARQUITETO",
+      "city": "MONTE AZUL PTA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "ADM ADMINISTRADORA",
+      "segment": "EMPREENDEDOR",
+      "city": "MATÃO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "IVAN SMOCKEL",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "ANGELO E FAVERO",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "DANILO HERCULANO",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "CREATIVE ARQUITETURA",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "BIA GADIA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "CCON CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "MARCO LEMOS",
+      "segment": "EMPREENDEDOR",
+      "city": "ESTRELA BARRA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "DIAMOND",
+      "segment": "EMPREENDEDOR",
+      "city": "ARARAQUARA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "EQUIPE COMERCIAL",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "JUNIOR AGUIAR",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "FABIOLA CONSOLI",
+      "segment": "ARQUITETO",
+      "city": "FRONTEIRA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "BRUNA MARTINS",
+      "segment": "ARQUITETO",
+      "city": "POTIRENDABA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CASSIO 44 ARQ",
+      "segment": "ARQUITETO",
+      "city": "MATÃO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "RUAN MIELE",
+      "segment": "ARQUITETO",
+      "city": "GUAÍRA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "BRUNA CAMARGO",
+      "segment": "ARQUITETO",
+      "city": "SÃO CARLOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "BRUNA CAMPANELLI",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ARIANA BASTOS",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "LASA EMPREEND",
+      "segment": "EMPREENDEDOR",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "PRISMA CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "KELLY BOLDRINI",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "SAZO CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "DENISE ZOLLA",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "RAQUEL ESTEVES",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "MONISE ULIAN",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "RENATA HOTZ",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "FERNANDA RIBEIRO",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "TAÍS NOGUEIRA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CONCAF",
+      "segment": "ENGENHEIRO",
+      "city": "CATANDUVA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "ABITARE ARQUITETURA E ENGENHARIA",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "SANDRA HAYEK",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "REGINALDO",
+      "segment": "EQUIPE COMERCIAL",
+      "city": "PORTO FERREIRA",
+      "classification": 4,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "VERITAS EMPREEND",
+      "segment": "CONSTRUTORA",
+      "city": "BEBEDOURO",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "VIZIACK ARQ",
+      "segment": "ENGENHEIRO",
+      "city": "GUARIBA",
+      "classification": 4,
+      "color": "VERDE",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "PROSPECÇÃO RENAN",
+      "segment": "ARQUITETO",
+      "city": "COLINA",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "JARBAS BELOTTI",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "IVO GAMBIRASI",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "OSVALTE BOVONI",
+      "segment": "ARQUITETO",
+      "city": "PARAÍSO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "BACURI",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "MARCIO ARAUJO",
+      "segment": "ARQUITETO",
+      "city": "SÃO JOSÉ RIO PRETO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CELINA MOLINARI",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "LEDER FERREIRA",
+      "segment": "ARQUITETO",
+      "city": "ITAJOBI",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MAICON ROSSI",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CLAUDIA BRAGA",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CLARISSA MENDONÇA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ROBERTA AVELAR",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "JULIANA CARONI",
+      "segment": "ARQUITETO",
+      "city": "MONTE AZUL",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "GISLAINE BERNARDES",
+      "segment": "ARQUITETO",
+      "city": "PIRANGI",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "GARCIA",
+      "segment": "EMPREENDEDOR",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "HENRIQUE SARAVALLI",
+      "segment": "ENGENHEIRO",
+      "city": "RIBEIRÃO PRETO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "JANELA ARQUITETOS",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "FRANK MANCINI",
+      "segment": "EMPREENDEDOR",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "DANILO CASSIANO",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "PATRICIA SANTOS",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ROENI PIROLLA",
+      "segment": "ENGENHEIRO",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "DENILSON PRETO",
+      "segment": "ENGENHEIRO",
+      "city": "PIRANGI",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ROGERIO CASSEB",
+      "segment": "ENGENHEIRO",
+      "city": "MONTE AZUL",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "OSCALINO",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "EDUARDO REZENDE ENG",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "AIGON AFONSO ARQUITETO",
+      "segment": "ARQUITETO",
+      "city": "PLANURA",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "SOL ARQUITETURA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "LEITE STORE - ARQUITETURA CRIATIVA",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "EDEVALDO CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BEBEDOURO",
+      "classification": 3,
+      "color": "AMARELO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "SOUZA MARIA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "VOLUME ENGENHARIA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "JEFERSSON NYL",
+      "segment": "EMPREENDEDOR",
+      "city": "ITU",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "JULIO LOPES",
+      "segment": "ARQUITETO",
+      "city": "IBITINGA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "ALINE CAMARGO",
+      "segment": "ARQUITETO",
+      "city": "JOSÉ BONIFÁCIO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MAURICIO DINARDI",
+      "segment": "EMPREENDEDOR",
+      "city": "BEBEDOURO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "THIAGO BACHEGA",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "MACHADO E AUGUSTO",
+      "segment": "ARQUITETO",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CAMILA STRANG",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "JULIANA WAGNER",
+      "segment": "ARQUITETO",
+      "city": "SÃO JOSÉ RIO PRETO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "WALTER",
+      "segment": "ARQUITETO",
+      "city": "VOTUPORANGA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "NUCASA CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "TARRAF",
+      "segment": "CONSTRUTORA",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CERRADINHO",
+      "segment": "EMPREENDEDOR",
+      "city": "CATANDUVA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "JF BRICKS",
+      "segment": "CONSTRUTORA",
+      "city": "BEBEDOURO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "CADU CAVALARI",
+      "segment": "ARQUITETO",
+      "city": "VOTUPORANGA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "JULIANA FARIA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ALEXANDRE CAROTINI",
+      "segment": "ARQUITETO",
+      "city": "SERTÃOZINHO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "BARBARA BALATORI",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "NAYARA ORLOVIKS",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MURILO FURLANETTO",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MARCELO LANFREDI",
+      "segment": "ARQUITETO",
+      "city": "MONTE ALTO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "YVES SARAIVA",
+      "segment": "ARQUITETO",
+      "city": "IBITINGA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "CAMILA CAVESAN",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "THAIS REGINA",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "VM ARQUITETURA",
+      "segment": "ARQUITETO",
+      "city": "VOTUPORANGA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "SERGIO FACCI",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "JOÃO VINICIUS OLIMPIA",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "RITA RAMOS",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA RENAN",
+        "BD"
+      ]
+    },
+    {
+      "name": "VINICIUS DIAN",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "LUCAS DAMASCENO",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ROGÉRIO KROGER",
+      "segment": "EMPREENDEDOR",
+      "city": "SÃO PAULO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "GABRIELE ASSUNÇÃO",
+      "segment": "ARQUITETO",
+      "city": "OLÍMPIA",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "LIGIA TOTA",
+      "segment": "ARQUITETO",
+      "city": "MONTE ALTO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "THIAGO EMERICH",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ENG. CARLOS ANGELO DA SILVA",
+      "segment": "ENGENHEIRO",
+      "city": "SÃO CARLOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "VALERIA CAPUSSO",
+      "segment": "ARQUITETO",
+      "city": "SÃO JOSÉ RIO PRETO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "DUDA PETROCCHI",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "HR ARQUITETURA",
+      "segment": "ARQUITETO",
+      "city": "SERTÃOZINHO",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ANDREZA PASSILONGO",
+      "segment": "ARQUITETO",
+      "city": "PIRANGI",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "WILSON BONATELLI ARQUITETO E URBANISTA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 2,
+      "color": "AZUL",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "CESARI CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MATHEUS",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "GUIBI CONSTRUTORA",
+      "segment": "CONSTRUTORA",
+      "city": "BEBEDOURO",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "SILVIO CATALANI",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "POLO17",
+      "segment": "CONSTRUTORA",
+      "city": "BARRETOS",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "FABIO TRIUNFO",
+      "segment": "ARQUITETO",
+      "city": "CATANDUVA",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "ARIENE RP",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MAISA SISDELLI",
+      "segment": "ARQUITETO",
+      "city": "VIRADOURO",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MARIANNA LIMA",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "AGENDA MENINAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "BRUNA PINHAL",
+      "segment": "ARQUITETO",
+      "city": "BEBEDOURO",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "SUELDO",
+      "segment": "EMPREENDEDOR",
+      "city": "OLÍMPIA",
+      "classification": 1,
+      "color": "VERMELHO",
+      "sources": [
+        "VENDAS",
+        "BD"
+      ]
+    },
+    {
+      "name": "MAYRA BARCELOS (VILLIGER ARQ)",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "CARLA VIZIACK",
+      "segment": "ENGENHEIRO",
+      "city": "GUARIBA",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "JCM ARQUITETURA (JULIANA CARONI)",
+      "segment": "ARQUITETO",
+      "city": "PIRANGI",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "CAROL POSTI",
+      "segment": "ARQUITETO",
+      "city": "BARRETOS",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "AIGON AFONSO",
+      "segment": "ARQUITETO",
+      "city": "COLINA",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "LOFFTH ARQUITETURA (JHENIFFER SOARES)",
+      "segment": "ARQUITETO",
+      "city": "FRONTEIRA",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "ARDUO ARQUITETURA (SNOW, RAFAEL)",
+      "segment": "ARQUITETO",
+      "city": "FRUTAL",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "GISLAINE MATTA",
+      "segment": "ARQUITETO",
+      "city": "FRUTAL",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "HOMY ARQUITETURA (MARIA FERNANDA)",
+      "segment": "ARQUITETO",
+      "city": "FRUTAL",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "LAYDSOM MARRA",
+      "segment": "ARQUITETO",
+      "city": "FRUTAL",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "NÍVEL ARQUITETURA (JOÃO OTAVIO)",
+      "segment": "ARQUITETO",
+      "city": "FRUTAL",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "RUAN MIELE (UMA PASSO)",
+      "segment": "ARQUITETO",
+      "city": "GUAÍRA",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    },
+    {
+      "name": "RODRIGO BURIOSE",
+      "segment": "ENGENHEIRO",
+      "city": "BARRETOS",
+      "classification": null,
+      "color": null,
+      "sources": [
+        "AGENDA MENINAS"
+      ]
+    }
+  ],
+  "sales": [
+    {
+      "excel_row": 3,
+      "client_name": "VANIA COLINA",
+      "city": "COLINA",
+      "contract_date": "2022-01-17",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 4,
+      "client_name": "VIVIAM E RENATO",
+      "city": "PINDORAMA",
+      "contract_date": "2022-01-26",
+      "value": 40000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 5,
+      "client_name": "JOAO MARCELO",
+      "city": "CATANDUVA",
+      "contract_date": "2022-02-03",
+      "value": 170000.0,
+      "partner_name": "CELINA MOLINARI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 6,
+      "client_name": "WANDER BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2022-02-03",
+      "value": 100000.0,
+      "partner_name": "CLARISSA MENDONÇA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 7,
+      "client_name": "MAICON GUIBI",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-03",
+      "value": 70000.0,
+      "partner_name": "GUIBI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 8,
+      "client_name": "DENILSON PORTAL DO LAGO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-03",
+      "value": 100000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 9,
+      "client_name": "CAMILO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-05",
+      "value": 100000.0,
+      "partner_name": "KELLY BOLDRINI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 10,
+      "client_name": "LAURA FECHOU",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-05",
+      "value": 20000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 11,
+      "client_name": "CM VANESSA CESARI",
+      "city": "BARRETOS",
+      "contract_date": "2022-02-10",
+      "value": 100000.0,
+      "partner_name": "CESARI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 12,
+      "client_name": "GC BOYAN",
+      "city": "BARRETOS",
+      "contract_date": "2022-02-10",
+      "value": 50000.0,
+      "partner_name": "DANILO HERCULANO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 13,
+      "client_name": "ADRIANO MARTIN",
+      "city": "CATANDUVA",
+      "contract_date": "2022-02-10",
+      "value": 25000.0,
+      "partner_name": "FABIO TRIUNFO",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 14,
+      "client_name": "GC WALMIR",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-10",
+      "value": 50000.0,
+      "partner_name": "MAICON ROSSI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 15,
+      "client_name": "YEDA",
+      "city": "BARRETOS",
+      "contract_date": "2022-02-10",
+      "value": 120000.0,
+      "partner_name": "SERGIO FACCI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 16,
+      "client_name": "SERGIO PIVETTA",
+      "city": "SANTA ADÉLIA",
+      "contract_date": "2022-02-18",
+      "value": 75000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 17,
+      "client_name": "EDER PAVANI",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-20",
+      "value": 50000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 18,
+      "client_name": "SILVANO VZ PREDIO",
+      "city": "BARRETOS",
+      "contract_date": "2022-02-20",
+      "value": 70000.0,
+      "partner_name": "SAZO CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 19,
+      "client_name": "JOSE JORGE BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2022-02-23",
+      "value": 70000.0,
+      "partner_name": "OSCALINO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 20,
+      "client_name": "SOLFARMA",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-02-24",
+      "value": 85000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 21,
+      "client_name": "JOÃO",
+      "city": "BORBOREMA",
+      "contract_date": "2022-03-01",
+      "value": 20000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 22,
+      "client_name": "AZALEIA",
+      "city": "BARRETOS",
+      "contract_date": "2022-03-10",
+      "value": 520000.0,
+      "partner_name": "BACURI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 23,
+      "client_name": "JACKSON",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-03-10",
+      "value": 45000.0,
+      "partner_name": "BRUNA PINHAL",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 24,
+      "client_name": "LUIS GUSTAVO CATANDUVA",
+      "city": "CATANDUVA",
+      "contract_date": "2022-03-10",
+      "value": 60000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 25,
+      "client_name": "ALINSON CASA INT.",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-03-10",
+      "value": 30000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 26,
+      "client_name": "TINA JABOTICABAL",
+      "city": "JABOTICABAL",
+      "contract_date": "2022-03-10",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 27,
+      "client_name": "FRANK JB05",
+      "city": "BARRETOS",
+      "contract_date": "2022-03-15",
+      "value": 64000.0,
+      "partner_name": "FRANK MANCINI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 28,
+      "client_name": "FRANK JB10",
+      "city": "BARRETOS",
+      "contract_date": "2022-03-15",
+      "value": 75000.0,
+      "partner_name": "FRANK MANCINI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 29,
+      "client_name": "IVAN SMOCKEL - PORTINHOLAS",
+      "city": "BARRETOS",
+      "contract_date": "2022-03-20",
+      "value": 16000.0,
+      "partner_name": "IVAN SMOCKEL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 30,
+      "client_name": "JUNIOR SALIM",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-03-23",
+      "value": 102000.0,
+      "partner_name": "RENATA HOTZ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 31,
+      "client_name": "PAULO MADEIRA",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-03-30",
+      "value": 49000.0,
+      "partner_name": "GUIBI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 32,
+      "client_name": "SILVIO CATALANI - 4 CASA",
+      "city": "BARRETOS",
+      "contract_date": "2022-04-12",
+      "value": 125200.0,
+      "partner_name": "SILVIO CATALANI",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 33,
+      "client_name": "ROSI",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-04-13",
+      "value": 28000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 34,
+      "client_name": "ADENILSON NOVA TINTAS",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-04-18",
+      "value": 35000.0,
+      "partner_name": "CLAUDIA BRAGA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 35,
+      "client_name": "CAUE E MARIA EMILIA",
+      "city": "CATANDUVA",
+      "contract_date": "2022-04-27",
+      "value": 50000.0,
+      "partner_name": "CELINA MOLINARI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 36,
+      "client_name": "DANILO CESARI",
+      "city": "BARRETOS",
+      "contract_date": "2022-04-27",
+      "value": 63000.0,
+      "partner_name": "DANILO CASSIANO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 37,
+      "client_name": "IRINEU",
+      "city": "BARRETOS",
+      "contract_date": "2022-04-30",
+      "value": 159200.0,
+      "partner_name": "IVAN SMOCKEL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 38,
+      "client_name": "GUILHERME BUZATTO",
+      "city": "CRAVINHOS",
+      "contract_date": "2022-04-30",
+      "value": 273000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 39,
+      "client_name": "ANDRÉ MICHELI",
+      "city": "PIRANGI",
+      "contract_date": "2022-05-05",
+      "value": 82000.0,
+      "partner_name": "DENILSON PRETO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 40,
+      "client_name": "BRENO E ALINE",
+      "city": "CATANDUVA",
+      "contract_date": "2022-05-10",
+      "value": 135000.0,
+      "partner_name": "CELINA MOLINARI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 41,
+      "client_name": "PEDRO PLASTRIPEL - CARNES + LOJA",
+      "city": "BARRETOS",
+      "contract_date": "2022-05-12",
+      "value": 65000.0,
+      "partner_name": "GARCIA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 42,
+      "client_name": "PEDRO PLASTRIPEL - ESCRITÓRIO ALUGUEL",
+      "city": "BARRETOS",
+      "contract_date": "2022-05-12",
+      "value": 20000.0,
+      "partner_name": "GARCIA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 43,
+      "client_name": "OLAVO",
+      "city": "MONTE AZUL",
+      "contract_date": "2022-05-12",
+      "value": 20000.0,
+      "partner_name": "ROGERIO CASSEB",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 44,
+      "client_name": "SUELDO - CASA PROPRIA",
+      "city": "OLÍMPIA",
+      "contract_date": "2022-05-12",
+      "value": 44000.0,
+      "partner_name": "SUELDO",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 45,
+      "client_name": "EDUARDO MIZANI",
+      "city": "FRONTEIRA",
+      "contract_date": "2022-05-17",
+      "value": 157000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 46,
+      "client_name": "MARCIO LUMA",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-05-23",
+      "value": 32000.0,
+      "partner_name": "PATRICIA SANTOS",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 47,
+      "client_name": "MICHELLE FERNANDES",
+      "city": "BARRETOS",
+      "contract_date": "2022-05-23",
+      "value": 65000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 48,
+      "client_name": "ZEZÉ",
+      "city": "VIRADOURO",
+      "contract_date": "2022-05-27",
+      "value": 85000.0,
+      "partner_name": "MAICON ROSSI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 49,
+      "client_name": "CHAFEI",
+      "city": "BARRETOS",
+      "contract_date": "2022-05-30",
+      "value": 110000.0,
+      "partner_name": "JULIANA FARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 50,
+      "client_name": "PAULINHO MIXUS",
+      "city": "BRAGANÇA",
+      "contract_date": "2022-06-01",
+      "value": 2550000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 51,
+      "client_name": "GRAZIELA MAE",
+      "city": "BARRETOS",
+      "contract_date": "2022-06-22",
+      "value": 30000.0,
+      "partner_name": "CESARI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 52,
+      "client_name": "FAUSTO",
+      "city": "GUAÍRA",
+      "contract_date": "2022-06-22",
+      "value": 70000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 53,
+      "client_name": "SOGRO FAUSTO GAUIRA",
+      "city": "GUAÍRA",
+      "contract_date": "2022-06-22",
+      "value": 69000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 54,
+      "client_name": "PAULA PARIS",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-06-23",
+      "value": 87500.0,
+      "partner_name": "JANELA ARQUITETOS",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 55,
+      "client_name": "MARILDA (matheus fechou)",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-06-23",
+      "value": 30000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 56,
+      "client_name": "DENILSON - OBRA 2",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-06-27",
+      "value": 100000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 57,
+      "client_name": "FERNANDO ELDORADO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-06-30",
+      "value": 72000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 58,
+      "client_name": "AIMORÉS",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2022-07-05",
+      "value": 200000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 59,
+      "client_name": "FABIO FACHINI",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-07-05",
+      "value": 134000.0,
+      "partner_name": "FERNANDA RIBEIRO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 60,
+      "client_name": "ANDRÉ E SUELEN - CAMBUI",
+      "city": "CATANDUVA",
+      "contract_date": "2022-07-05",
+      "value": 42600.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 61,
+      "client_name": "ANDRÉ E BLOGUEIRA",
+      "city": "BARRETOS",
+      "contract_date": "2022-07-05",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 62,
+      "client_name": "CAIO E RAFAELA",
+      "city": "BORBOREMA",
+      "contract_date": "2022-07-10",
+      "value": 82400.0,
+      "partner_name": "LEDER FERREIRA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 63,
+      "client_name": "MARIO (MATHEUS)",
+      "city": "MIGUELOPOLIS",
+      "contract_date": "2022-07-12",
+      "value": 30000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 64,
+      "client_name": "JUNIOR GALVÃO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-08-01",
+      "value": 80000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 65,
+      "client_name": "RENATA LAMPA (MATHEUS)",
+      "city": "MONTE ALTO",
+      "contract_date": "2022-08-03",
+      "value": 40000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 66,
+      "client_name": "LUCILA E NETO",
+      "city": "CATANDUVA",
+      "contract_date": "2022-08-10",
+      "value": 190000.0,
+      "partner_name": "ANGELO E FAVERO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 67,
+      "client_name": "PAULINHO E VIVIAN APTO",
+      "city": "SÃO PAULO",
+      "contract_date": "2022-08-10",
+      "value": 30000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 68,
+      "client_name": "DRAUSIO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-08-10",
+      "value": 40000.0,
+      "partner_name": "LIGIA TOTA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 69,
+      "client_name": "MAURO (MATHEUS FECHOU)",
+      "city": "PARAISO",
+      "contract_date": "2022-08-10",
+      "value": 50000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 70,
+      "client_name": "MIRIAN (MATHEUS FECHOU)",
+      "city": "GUAÍRA",
+      "contract_date": "2022-08-10",
+      "value": 35000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 71,
+      "client_name": "FRANCISCO E REGINA",
+      "city": "BARRETOS",
+      "contract_date": "2022-08-17",
+      "value": 75000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 72,
+      "client_name": "ADHEMAR VIZINHO",
+      "city": "FRONTEIRA",
+      "contract_date": "2022-08-20",
+      "value": 55000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 73,
+      "client_name": "LUCAS PUPIN",
+      "city": "CANDIDO",
+      "contract_date": "2022-08-23",
+      "value": 171500.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 74,
+      "client_name": "PAULO PARIS GUIBI",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-08-30",
+      "value": 40000.0,
+      "partner_name": "GUIBI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 75,
+      "client_name": "EDIFÍCIO VANESSA",
+      "city": "BARRETOS",
+      "contract_date": "2022-09-01",
+      "value": 1630000.0,
+      "partner_name": "CESARI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 76,
+      "client_name": "MARCIO IRMÃO",
+      "city": "TAQUARAL",
+      "contract_date": "2022-09-05",
+      "value": 45000.0,
+      "partner_name": "GISLAINE BERNARDES",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 77,
+      "client_name": "EDSON TROVO PORTA ENTRADA",
+      "city": "CATANDUVA",
+      "contract_date": "2022-09-10",
+      "value": 40000.0,
+      "partner_name": "CELINA MOLINARI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 78,
+      "client_name": "PAULO CUNHA CLARISSA ARQ",
+      "city": "BARRETOS",
+      "contract_date": "2022-09-25",
+      "value": 35000.0,
+      "partner_name": "CLARISSA MENDONÇA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 79,
+      "client_name": "VANIA ALVES (MATHEUS)",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-09-25",
+      "value": 83000.0,
+      "partner_name": "PATRICIA SANTOS",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 80,
+      "client_name": "IVONETE",
+      "city": "BARRETOS",
+      "contract_date": "2022-10-03",
+      "value": 130000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 81,
+      "client_name": "GIOVANI ESCRITÓRIO",
+      "city": "JABORANDI",
+      "contract_date": "2022-10-04",
+      "value": 70000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 82,
+      "client_name": "LUCIÂNGELA - PORTÕES E PIVO",
+      "city": "GUAÍRA",
+      "contract_date": "2022-10-10",
+      "value": 85000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 83,
+      "client_name": "BAIANINHO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-10-10",
+      "value": 20000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 84,
+      "client_name": "RANGEL",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-10-15",
+      "value": 150000.0,
+      "partner_name": "CLAUDIA BRAGA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 85,
+      "client_name": "MAURICIO - CASA PRÓPRIA",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-10-15",
+      "value": 120000.0,
+      "partner_name": "MAICON ROSSI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 86,
+      "client_name": "DALVA",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-10-19",
+      "value": 60000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 87,
+      "client_name": "CHÁCARA EMERSON",
+      "city": "MONTE AZUL",
+      "contract_date": "2022-10-25",
+      "value": 160000.0,
+      "partner_name": "JULIANA CARONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 88,
+      "client_name": "HEBER - CLUBE DE TIRO",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-10-25",
+      "value": 200000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 89,
+      "client_name": "JOCELI",
+      "city": "VIRADOURO",
+      "contract_date": "2022-10-27",
+      "value": 87000.0,
+      "partner_name": "MAISA SISDELLI",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 90,
+      "client_name": "THAIS E LUCAS",
+      "city": "MONTE ALTO",
+      "contract_date": "2022-11-01",
+      "value": 115000.0,
+      "partner_name": "JULIANA CARONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 91,
+      "client_name": "ROENI PARIS",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-11-01",
+      "value": 35000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 92,
+      "client_name": "LASA EMPREENDIMENTOS ALAN",
+      "city": "BARRETOS",
+      "contract_date": "2022-11-03",
+      "value": 75000.0,
+      "partner_name": "LASA EMPREEND",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 93,
+      "client_name": "SIMÃO TAMBORÉ",
+      "city": "BARRETOS",
+      "contract_date": "2022-11-15",
+      "value": 30000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 94,
+      "client_name": "MARCELO PRIMO MARQUINHOS",
+      "city": "BARRETOS",
+      "contract_date": "2022-11-15",
+      "value": 35000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 95,
+      "client_name": "KATIA E LAERCIO",
+      "city": "CATANDUVA",
+      "contract_date": "2022-11-18",
+      "value": 191000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 96,
+      "client_name": "THAIZE E GILMAR",
+      "city": "PIRANGI",
+      "contract_date": "2022-11-20",
+      "value": 50000.0,
+      "partner_name": "GISLAINE BERNARDES",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 97,
+      "client_name": "FLAVIA ARQ ITAJOBI",
+      "city": "ITAJOBI",
+      "contract_date": "2022-11-20",
+      "value": 40000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 98,
+      "client_name": "SACADAS MB (JORGE, PEDRO, MARCELA)",
+      "city": "BEBEDOURO",
+      "contract_date": "2022-11-20",
+      "value": 50000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 99,
+      "client_name": "BLUE CONSTRUTORA - EDIFÍCIO TIMES",
+      "city": "BARRETOS",
+      "contract_date": "2023-01-05",
+      "value": 1050000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 100,
+      "client_name": "LUCIANO SEMPIONATO",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-01-05",
+      "value": 340000.0,
+      "partner_name": "DANILO HERCULANO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 101,
+      "client_name": "MARCELO E ALINE",
+      "city": "BARRETOS",
+      "contract_date": "2023-01-05",
+      "value": 130000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 102,
+      "client_name": "BRENO LIMA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-01-10",
+      "value": 180000.0,
+      "partner_name": "MONISE ULIAN",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 103,
+      "client_name": "RODRIGO GARZIERA",
+      "city": "BARRETOS",
+      "contract_date": "2023-01-10",
+      "value": 120000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 104,
+      "client_name": "FABIANA HADDAD",
+      "city": "FRONTEIRA",
+      "contract_date": "2023-01-10",
+      "value": 120000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 105,
+      "client_name": "WILLIAN - BOTANICO",
+      "city": "BARRETOS",
+      "contract_date": "2023-01-10",
+      "value": 170000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 106,
+      "client_name": "TECNOBEEF",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-01-20",
+      "value": 114000.0,
+      "partner_name": "BRUNA CAMPANELLI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 107,
+      "client_name": "MARCIO HORTENSE",
+      "city": "BORBOREMA",
+      "contract_date": "2023-01-20",
+      "value": 270000.0,
+      "partner_name": "LEDER FERREIRA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 108,
+      "client_name": "ANDRÉIA (MATHEUS)",
+      "city": "PITANGUEIRAS",
+      "contract_date": "2023-02-07",
+      "value": 40000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 109,
+      "client_name": "BOIAN - CASA PRÓPRIA",
+      "city": "BARRETOS",
+      "contract_date": "2023-02-28",
+      "value": 200000.0,
+      "partner_name": "DANILO HERCULANO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 110,
+      "client_name": "VALTER",
+      "city": "BARRETOS",
+      "contract_date": "2023-02-28",
+      "value": 120000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 111,
+      "client_name": "MATHEUS TURCO",
+      "city": "OLÍMPIA",
+      "contract_date": "2023-03-05",
+      "value": 105000.0,
+      "partner_name": "JOÃO VINICIUS OLIMPIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 112,
+      "client_name": "FAZENDA SANTA ROSA",
+      "city": "ALTAIR",
+      "contract_date": "2023-03-09",
+      "value": 84000.0,
+      "partner_name": "BRUNA CAMPANELLI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 113,
+      "client_name": "EDUARDO REZENDE - TAMBORÉ",
+      "city": "BARRETOS",
+      "contract_date": "2023-03-15",
+      "value": 60000.0,
+      "partner_name": "EDUARDO REZENDE ENG",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 114,
+      "client_name": "ANDRÉ REIS",
+      "city": "BARRETOS",
+      "contract_date": "2023-03-20",
+      "value": 120000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 115,
+      "client_name": "PAULA AFONSO",
+      "city": "PIRANGI",
+      "contract_date": "2023-03-20",
+      "value": 20000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 116,
+      "client_name": "MARVIN",
+      "city": "VIRADOURO",
+      "contract_date": "2023-03-20",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 117,
+      "client_name": "ITAL CAMPINAS - PEGORARO",
+      "city": "CAMPINAS",
+      "contract_date": "2023-03-22",
+      "value": 220000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 118,
+      "client_name": "CARLOS E ADRIANA",
+      "city": "GUAÍRA",
+      "contract_date": "2023-03-27",
+      "value": 130000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 119,
+      "client_name": "CLAITON",
+      "city": "BARRETOS",
+      "contract_date": "2023-03-28",
+      "value": 60000.0,
+      "partner_name": "JULIANA FARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 120,
+      "client_name": "MAURO",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-03-28",
+      "value": 182000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 121,
+      "client_name": "GUILHERME E MARINA",
+      "city": "CATANDUVA",
+      "contract_date": "2023-04-10",
+      "value": 125000.0,
+      "partner_name": "ANGELO E FAVERO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 122,
+      "client_name": "MYURI + ED ANGELA",
+      "city": "BARRETOS",
+      "contract_date": "2023-04-10",
+      "value": 25000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 123,
+      "client_name": "MÁRCIO IRMÃO - PT2",
+      "city": "TAQUARAL",
+      "contract_date": "2023-04-12",
+      "value": 65000.0,
+      "partner_name": "GISLAINE BERNARDES",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 124,
+      "client_name": "SANTHIAGO E NATALIE",
+      "city": "BARRETOS",
+      "contract_date": "2023-04-20",
+      "value": 137000.0,
+      "partner_name": "IVAN SMOCKEL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 125,
+      "client_name": "JUAN - CEREALISTA E CASA",
+      "city": "JABORANDI",
+      "contract_date": "2023-04-20",
+      "value": 65000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 126,
+      "client_name": "PORTAL DO LAGO 2",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-04-20",
+      "value": 103000.0,
+      "partner_name": "JF BRICKS",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 127,
+      "client_name": "FREDERICO GERLACK",
+      "city": "ITAJOBI",
+      "contract_date": "2023-04-20",
+      "value": 165000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 128,
+      "client_name": "GILMARIA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-04-20",
+      "value": 12000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 129,
+      "client_name": "ALEXANDRE E JULIANA",
+      "city": "CATANDUVA",
+      "contract_date": "2023-04-27",
+      "value": 259000.0,
+      "partner_name": "ARIANA BASTOS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 130,
+      "client_name": "FÁBIO E FLAVIA",
+      "city": "CATANDUVA",
+      "contract_date": "2023-05-05",
+      "value": 75000.0,
+      "partner_name": "FABIO TRIUNFO",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 131,
+      "client_name": "MARCOS E NANA",
+      "city": "FRONTEIRA",
+      "contract_date": "2023-05-10",
+      "value": 100000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 132,
+      "client_name": "DOUGLAS BUSNARDO",
+      "city": "PIRANGI",
+      "contract_date": "2023-05-15",
+      "value": 80000.0,
+      "partner_name": "GISLAINE BERNARDES",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 133,
+      "client_name": "ALEXANDRE",
+      "city": "ITAJOBI",
+      "contract_date": "2023-05-15",
+      "value": 40000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 134,
+      "client_name": "WILLIAN BOTANICO - GUARDA CORPO",
+      "city": "BARRETOS",
+      "contract_date": "2023-05-30",
+      "value": 30000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 135,
+      "client_name": "MARZY",
+      "city": "GUAÍRA",
+      "contract_date": "2023-05-31",
+      "value": 80000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 136,
+      "client_name": "MOACIR BRAIDO",
+      "city": "BARRETOS",
+      "contract_date": "2023-05-31",
+      "value": 180000.0,
+      "partner_name": "ROBERTA AVELAR",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 137,
+      "client_name": "CLAITON - RIPADO",
+      "city": "BARRETOS",
+      "contract_date": "2023-06-05",
+      "value": 40000.0,
+      "partner_name": "JULIANA FARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 138,
+      "client_name": "VICTOR CAMPANELLI",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-06-15",
+      "value": 80000.0,
+      "partner_name": "BRUNA CAMPANELLI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 139,
+      "client_name": "CCON - HOPE",
+      "city": "BARRETOS",
+      "contract_date": "2023-06-15",
+      "value": 240000.0,
+      "partner_name": "CCON CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 140,
+      "client_name": "EVA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-06-15",
+      "value": 55000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 141,
+      "client_name": "ITAL - NAVE CENTRAL + PORTAS AUTO",
+      "city": "CAMPINAS",
+      "contract_date": "2023-06-26",
+      "value": 70000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 142,
+      "client_name": "THE ONE",
+      "city": "BARRETOS",
+      "contract_date": "2023-06-30",
+      "value": 130000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 143,
+      "client_name": "SILVANA (MARCIO ARAUJO)",
+      "city": "CATANDUVA",
+      "contract_date": "2023-06-30",
+      "value": 30000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 144,
+      "client_name": "WILLIAN LG201 (PORTAS CORREDOR)",
+      "city": "BARRETOS",
+      "contract_date": "2023-06-30",
+      "value": 20000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 145,
+      "client_name": "ROGÉRIO ROSALLES",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2023-07-14",
+      "value": 110000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 146,
+      "client_name": "GUILHERME SPINA",
+      "city": "BARRETOS",
+      "contract_date": "2023-07-14",
+      "value": 166000.0,
+      "partner_name": "HENRIQUE SARAVALLI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 147,
+      "client_name": "ALINI CARPEJANI",
+      "city": "BARRETOS",
+      "contract_date": "2023-07-14",
+      "value": 73000.0,
+      "partner_name": "LUCAS DAMASCENO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 148,
+      "client_name": "FREDERICO GERLACK (ACM)",
+      "city": "ITAJOBI",
+      "contract_date": "2023-07-20",
+      "value": 41000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 149,
+      "client_name": "MAPLE BEAR",
+      "city": "BARRETOS",
+      "contract_date": "2023-07-20",
+      "value": 150000.0,
+      "partner_name": "POLO17",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 150,
+      "client_name": "IBIS",
+      "city": "BARRETOS",
+      "contract_date": "2023-07-20",
+      "value": 250000.0,
+      "partner_name": "SOUZA MARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 151,
+      "client_name": "BACURI - PERGOLADO",
+      "city": "BARRETOS",
+      "contract_date": "2023-07-27",
+      "value": 85000.0,
+      "partner_name": "BACURI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 152,
+      "client_name": "JUNIOR NETO LOJA JOGADOR",
+      "city": "BARRETOS",
+      "contract_date": "2023-07-27",
+      "value": 41000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 153,
+      "client_name": "ROBERTA MARTINEZ",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-07-27",
+      "value": 20000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 154,
+      "client_name": "ROGÉRIO E JOSIANE",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-08-01",
+      "value": 42000.0,
+      "partner_name": "RENATA HOTZ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 155,
+      "client_name": "PEDRO PLASTRIPEL - CASA GARCIA",
+      "city": "BARRETOS",
+      "contract_date": "2023-08-05",
+      "value": 102000.0,
+      "partner_name": "GARCIA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 156,
+      "client_name": "BEVALE",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-08-05",
+      "value": 20000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 157,
+      "client_name": "PAULO GUSTAVO",
+      "city": "SANTA ADÉLIA",
+      "contract_date": "2023-08-10",
+      "value": 150000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 158,
+      "client_name": "CREMATÓRIO",
+      "city": "BARRETOS",
+      "contract_date": "2023-08-15",
+      "value": 32000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 159,
+      "client_name": "VIIV",
+      "city": "CATANDUVA",
+      "contract_date": "2023-08-20",
+      "value": 120000.0,
+      "partner_name": "CERRADINHO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 160,
+      "client_name": "RODRIGO PLASTRIPEL",
+      "city": "BARRETOS",
+      "contract_date": "2023-08-20",
+      "value": 30000.0,
+      "partner_name": "GARCIA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 161,
+      "client_name": "EVA CASA 1 E 2",
+      "city": "CATANDUVA",
+      "contract_date": "2023-08-20",
+      "value": 165000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 162,
+      "client_name": "MAURICIO DENARDI - INTERNAS",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-08-20",
+      "value": 27000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 163,
+      "client_name": "CRISTIANO",
+      "city": "VIRADOURO",
+      "contract_date": "2023-08-20",
+      "value": 60000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 164,
+      "client_name": "EDUARDO POLESI",
+      "city": "TERRA ROXA",
+      "contract_date": "2023-08-21",
+      "value": 25000.0,
+      "partner_name": "RENATA HOTZ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 165,
+      "client_name": "MARCOS BUKA",
+      "city": "CATANDUVA",
+      "contract_date": "2023-08-25",
+      "value": 195000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 166,
+      "client_name": "PARÓQUIA BUKA",
+      "city": "CATANDUVA",
+      "contract_date": "2023-08-25",
+      "value": 30000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 167,
+      "client_name": "FÁBIO BARROSO",
+      "city": "CATANDUVA",
+      "contract_date": "2023-09-01",
+      "value": 90000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 168,
+      "client_name": "APIS VIDA - LUIZ - MARLENE",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-09-01",
+      "value": 30000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 169,
+      "client_name": "APIS VIDA - LUIZ - INDÚSTRIA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-09-01",
+      "value": 10000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 170,
+      "client_name": "ADRIEL NUNES",
+      "city": "BARRETOS",
+      "contract_date": "2023-09-01",
+      "value": 25000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 171,
+      "client_name": "CALLEBE",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2023-09-01",
+      "value": 60000.0,
+      "partner_name": "ROGERIO CASSEB",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 172,
+      "client_name": "NETO RABRUNE",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-09-05",
+      "value": 100000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 173,
+      "client_name": "EMERSON MENGUE",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-09-05",
+      "value": 25000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 174,
+      "client_name": "DANIEL (MATHEUS SACADA)",
+      "city": "MONTE ALTO",
+      "contract_date": "2023-09-10",
+      "value": 60000.0,
+      "partner_name": "MATHEUS",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 175,
+      "client_name": "BEBETO",
+      "city": "TAQUARITINGA",
+      "contract_date": "2023-09-11",
+      "value": 145000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 176,
+      "client_name": "MOISES LIMA",
+      "city": "LAGOA SANTA",
+      "contract_date": "2023-09-15",
+      "value": 700000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 177,
+      "client_name": "MARCOS BORGHI",
+      "city": "FRONTEIRA",
+      "contract_date": "2023-09-15",
+      "value": 135000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 178,
+      "client_name": "ALCEU TAMBORÉ",
+      "city": "BARRETOS",
+      "contract_date": "2023-09-15",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 179,
+      "client_name": "EDSON LOPES",
+      "city": "BARRETOS",
+      "contract_date": "2023-09-20",
+      "value": 195000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 180,
+      "client_name": "EDUARDO E ISABELA",
+      "city": "TAQUARITINGA",
+      "contract_date": "2023-09-20",
+      "value": 110000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 181,
+      "client_name": "BIANCA E JOAO",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-10-01",
+      "value": 25000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 182,
+      "client_name": "PELE DE VIDRO - THE ONE",
+      "city": "BARRETOS",
+      "contract_date": "2023-10-02",
+      "value": 180000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 183,
+      "client_name": "MARCELO TOSCAN (VARANDA + PERGOLA)",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-10-02",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 184,
+      "client_name": "VILLA DAS FLORES - PORTINHOLAS",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-10-05",
+      "value": 65000.0,
+      "partner_name": "VERITAS EMPREEND",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 185,
+      "client_name": "LUCINEIA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-10-10",
+      "value": 155000.0,
+      "partner_name": "CLAUDIA BRAGA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 186,
+      "client_name": "CUIABANO LIMA",
+      "city": "BARRETOS",
+      "contract_date": "2023-10-15",
+      "value": 220000.0,
+      "partner_name": "BIA GADIA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 187,
+      "client_name": "MARIA JOSÉ",
+      "city": "BARRETOS",
+      "contract_date": "2023-10-15",
+      "value": 65000.0,
+      "partner_name": "DANILO CASSIANO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 188,
+      "client_name": "RONALDO CAMARA",
+      "city": "BARRETOS",
+      "contract_date": "2023-10-15",
+      "value": 70000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 189,
+      "client_name": "JOAO NETO (ROBERTA)",
+      "city": "BARRETOS",
+      "contract_date": "2023-10-15",
+      "value": 110000.0,
+      "partner_name": "ROBERTA AVELAR",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 190,
+      "client_name": "MOISES LIMA (GUARDA CORPO)",
+      "city": "LAGOA SANTA",
+      "contract_date": "2023-10-20",
+      "value": 440000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 191,
+      "client_name": "RONALDO CAMARA",
+      "city": "BARRETOS",
+      "contract_date": "2023-10-25",
+      "value": 68000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 192,
+      "client_name": "CHRISTOWAN",
+      "city": "JABORANDI",
+      "contract_date": "2023-10-25",
+      "value": 40000.0,
+      "partner_name": "SILVIO CATALANI",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 193,
+      "client_name": "HANGAR CERRADINO",
+      "city": "CATANDUVA",
+      "contract_date": "2023-11-05",
+      "value": 120000.0,
+      "partner_name": "CERRADINHO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 194,
+      "client_name": "MARCO AIDAR",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-11-05",
+      "value": 30000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 195,
+      "client_name": "LASA - LEANDRO CASA PAI",
+      "city": "BARRETOS",
+      "contract_date": "2023-11-10",
+      "value": 50000.0,
+      "partner_name": "LASA EMPREEND",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 196,
+      "client_name": "AGAVEA",
+      "city": "RIBEIRÃO PRETO",
+      "contract_date": "2023-11-10",
+      "value": 183000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 197,
+      "client_name": "GUSTAVO SPINA",
+      "city": "BARRETOS",
+      "contract_date": "2023-11-12",
+      "value": 200000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 198,
+      "client_name": "HOTEL ALEIXO - OSVALTE",
+      "city": "PARAISO",
+      "contract_date": "2023-11-20",
+      "value": 60000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 199,
+      "client_name": "ALISON GAIARIM",
+      "city": "CATANDUVA",
+      "contract_date": "2023-11-20",
+      "value": 75000.0,
+      "partner_name": "VINICIUS DIAN",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 200,
+      "client_name": "RIAD - CLINICA ESTÉTICA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-11-30",
+      "value": 201000.0,
+      "partner_name": "CAMILA STRANG",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 201,
+      "client_name": "MARKA VEICULOS - FACHADA CORTINA",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-11-30",
+      "value": 135000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 202,
+      "client_name": "RADIUM",
+      "city": "BARRETOS",
+      "contract_date": "2023-11-30",
+      "value": 770000.0,
+      "partner_name": "VOLUME ENGENHARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 203,
+      "client_name": "MARKA VEICULOS - ESQUADRIAS",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-12-10",
+      "value": 35000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 204,
+      "client_name": "HEVERTON - TOM",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-12-10",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 205,
+      "client_name": "FRANCISCO ESCANDELAI",
+      "city": "CATANDUVA",
+      "contract_date": "2023-12-10",
+      "value": 30000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 206,
+      "client_name": "IBIS PORTINHOLAS E ANTONIO ESCRITÓRIO",
+      "city": "JABOTICABAL",
+      "contract_date": "2023-12-10",
+      "value": 30000.0,
+      "partner_name": "SOUZA MARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 207,
+      "client_name": "NETO MADEIRA PORTA PIVO",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-12-20",
+      "value": 22000.0,
+      "partner_name": "GUIBI CONSTRUTORA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 208,
+      "client_name": "FREDERICO POLACCI",
+      "city": "NOVO HORIZ",
+      "contract_date": "2023-12-20",
+      "value": 100000.0,
+      "partner_name": "LEDER FERREIRA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 209,
+      "client_name": "SACADA ROGERIO HABIT",
+      "city": "BEBEDOURO",
+      "contract_date": "2023-12-20",
+      "value": 15000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 210,
+      "client_name": "PRISCILLA ROJAS",
+      "city": "CATANDUVA",
+      "contract_date": "2023-12-30",
+      "value": 83000.0,
+      "partner_name": "CELINA MOLINARI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 211,
+      "client_name": "THE ONE - GUARDA CORPO",
+      "city": "BARRETOS",
+      "contract_date": "2024-01-10",
+      "value": 50000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 212,
+      "client_name": "CARLOS ALBERTO CUNHA - MUXARABI",
+      "city": "SÃO CARLOS",
+      "contract_date": "2024-01-15",
+      "value": 120000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 213,
+      "client_name": "GRT - CARGIL",
+      "city": "CAMPINAS",
+      "contract_date": "2024-01-15",
+      "value": 104000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 214,
+      "client_name": "EDSON LOPES - INTERNAS",
+      "city": "BARRETOS",
+      "contract_date": "2024-01-15",
+      "value": 72000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 215,
+      "client_name": "KOPPERT",
+      "city": "VISTA ALEGRE",
+      "contract_date": "2024-01-15",
+      "value": 50000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 216,
+      "client_name": "ANTONIO EDUARDO",
+      "city": "CATANDUVA",
+      "contract_date": "2024-01-15",
+      "value": 35000.0,
+      "partner_name": "RITA RAMOS",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 217,
+      "client_name": "PAULINHO - GUARDA CORPO",
+      "city": "BRAGANÇA",
+      "contract_date": "2024-01-20",
+      "value": 380000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 218,
+      "client_name": "SAMUEL SAMLUX",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2024-01-20",
+      "value": 210000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 219,
+      "client_name": "FABI CAVOLLI",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-01-26",
+      "value": 100000.0,
+      "partner_name": "DENISE ZOLLA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 220,
+      "client_name": "RIAD INTERNAS",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-02-05",
+      "value": 90000.0,
+      "partner_name": "CAMILA STRANG",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 221,
+      "client_name": "SUELY CASSIO",
+      "city": "MATÃO",
+      "contract_date": "2024-02-05",
+      "value": 300000.0,
+      "partner_name": "CASSIO 44 ARQ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 222,
+      "client_name": "NILSON BARROSO - LOJAS",
+      "city": "BARRETOS",
+      "contract_date": "2024-02-05",
+      "value": 130000.0,
+      "partner_name": "CLARISSA MENDONÇA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 223,
+      "client_name": "MARCOS BORGHI - RIPADOS",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-02-05",
+      "value": 250000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 224,
+      "client_name": "REGINALDO E ANDRÉIA",
+      "city": "CATANDUVA",
+      "contract_date": "2024-02-05",
+      "value": 50000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 225,
+      "client_name": "MARIA APARECIDA",
+      "city": "PALMARES",
+      "contract_date": "2024-02-05",
+      "value": 105000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 226,
+      "client_name": "ANDRÉ ZITO",
+      "city": "TAQUARITINGA",
+      "contract_date": "2024-02-05",
+      "value": 150000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 227,
+      "client_name": "IBIS - TÉRREO",
+      "city": "BARRETOS",
+      "contract_date": "2024-02-15",
+      "value": 140000.0,
+      "partner_name": "SOUZA MARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 228,
+      "client_name": "RIAD CLARABOIA",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-02-20",
+      "value": 40000.0,
+      "partner_name": "CAMILA STRANG",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 229,
+      "client_name": "GRT - CARGIL INTERNAS",
+      "city": "CAMPINAS",
+      "contract_date": "2024-02-20",
+      "value": 50000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 230,
+      "client_name": "ADRIANO E EDNA",
+      "city": "OLÍMPIA",
+      "contract_date": "2024-02-20",
+      "value": 180000.0,
+      "partner_name": "JUNIOR AGUIAR",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 231,
+      "client_name": "SILVANO",
+      "city": "BARRETOS",
+      "contract_date": "2024-02-20",
+      "value": 134000.0,
+      "partner_name": "SAZO CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 232,
+      "client_name": "LENA",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-02-25",
+      "value": 100000.0,
+      "partner_name": "DENISE ZOLLA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 233,
+      "client_name": "AZALEIA - ADICIONAIS",
+      "city": "BARRETOS",
+      "contract_date": "2024-03-10",
+      "value": 60000.0,
+      "partner_name": "BACURI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 234,
+      "client_name": "AZALEIA - COBERTURA EXTRA",
+      "city": "BARRETOS",
+      "contract_date": "2024-03-10",
+      "value": 27000.0,
+      "partner_name": "BACURI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 235,
+      "client_name": "SINVAL",
+      "city": "OLÍMPIA",
+      "contract_date": "2024-03-10",
+      "value": 145000.0,
+      "partner_name": "JUNIOR AGUIAR",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 236,
+      "client_name": "ROGÉRIO",
+      "city": "BORBOREMA",
+      "contract_date": "2024-03-10",
+      "value": 60000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 237,
+      "client_name": "OSVALDO E SANDRA",
+      "city": "BARRETOS",
+      "contract_date": "2024-03-10",
+      "value": 98000.0,
+      "partner_name": "SANDRA HAYEK",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 238,
+      "client_name": "EXECUTIVE EDUARDO E FABIANE",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-03-25",
+      "value": 120000.0,
+      "partner_name": "MAICON ROSSI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 239,
+      "client_name": "ANA RENATA",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2024-03-25",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 240,
+      "client_name": "CRED AGENCIAS",
+      "city": "DIVERSOS",
+      "contract_date": "2024-04-10",
+      "value": 530000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 241,
+      "client_name": "JOSÉ PARO",
+      "city": "BARRETOS",
+      "contract_date": "2024-04-18",
+      "value": 145000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 242,
+      "client_name": "ARMAZEM 4",
+      "city": "SANTOS",
+      "contract_date": "2024-04-20",
+      "value": 1100000.0,
+      "partner_name": "PROARQ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 243,
+      "client_name": "DOMINGOS",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2024-05-10",
+      "value": 105000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 244,
+      "client_name": "GRT - CARGIL ACRÉSCIMOS",
+      "city": "CAMPINAS",
+      "contract_date": "2024-05-10",
+      "value": 100000.0,
+      "partner_name": "GRT CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 245,
+      "client_name": "THIAGO JOVERNO",
+      "city": "CATANDUVA",
+      "contract_date": "2024-05-10",
+      "value": 175000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 246,
+      "client_name": "ANA CRISTINA",
+      "city": "COLINA",
+      "contract_date": "2024-05-13",
+      "value": 50000.0,
+      "partner_name": "CLARISSA MENDONÇA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 247,
+      "client_name": "JOÃO MARQUES",
+      "city": "GUAÍRA",
+      "contract_date": "2024-05-25",
+      "value": 185000.0,
+      "partner_name": "RUAN MIELE",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 248,
+      "client_name": "ALESSANDRA BARROS",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2024-06-10",
+      "value": 300000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 249,
+      "client_name": "ELENITA",
+      "city": "PLANURA",
+      "contract_date": "2024-06-10",
+      "value": 270000.0,
+      "partner_name": "BIA GADIA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 250,
+      "client_name": "ANDRÉ SAPORETTI",
+      "city": "RIBEIRÃO PRETO",
+      "contract_date": "2024-06-10",
+      "value": 150000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 251,
+      "client_name": "ESPAÇO SAÚDE - EMAEL",
+      "city": "BARRETOS",
+      "contract_date": "2024-06-15",
+      "value": 55000.0,
+      "partner_name": "PRISMA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 252,
+      "client_name": "RAFAEL ROSSI",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2024-06-15",
+      "value": 20000.0,
+      "partner_name": "VALERIA CAPUSSO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 253,
+      "client_name": "CAROLINA GUAPO",
+      "city": "JOSÉ BONIFÁCIO",
+      "contract_date": "2024-07-11",
+      "value": 25000.0,
+      "partner_name": "ALINE CAMARGO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 254,
+      "client_name": "SANTA ROSA - FIXOS",
+      "city": "ALTAIR",
+      "contract_date": "2024-07-11",
+      "value": 16000.0,
+      "partner_name": "BRUNA CAMPANELLI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 255,
+      "client_name": "MISS BELLA",
+      "city": "BARRETOS",
+      "contract_date": "2024-07-11",
+      "value": 125000.0,
+      "partner_name": "IVAN SMOCKEL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 256,
+      "client_name": "CRIS TURCO",
+      "city": "BARRETOS",
+      "contract_date": "2024-07-11",
+      "value": 15000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 257,
+      "client_name": "LAIS PEZZIM",
+      "city": "BARRETOS",
+      "contract_date": "2024-08-10",
+      "value": 52000.0,
+      "partner_name": "CCON CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 258,
+      "client_name": "RODRIGO BURIOSE",
+      "city": "BARRETOS",
+      "contract_date": "2024-08-10",
+      "value": 15000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 259,
+      "client_name": "ANDRÉ FERREIRA",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-08-15",
+      "value": 112000.0,
+      "partner_name": "KELLY BOLDRINI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 260,
+      "client_name": "EDIFÍCIO ORIGENS",
+      "city": "BARRETOS",
+      "contract_date": "2024-08-20",
+      "value": 306000.0,
+      "partner_name": "NUCASA CONSTRUTORA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 261,
+      "client_name": "CLINICA ACCORSI",
+      "city": "CATANDUVA",
+      "contract_date": "2024-08-25",
+      "value": 115000.0,
+      "partner_name": "CONCAF",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 262,
+      "client_name": "VEIGA EMPREENDIMENTOS",
+      "city": "TANABI",
+      "contract_date": "2024-08-25",
+      "value": 1750000.0,
+      "partner_name": "TÉKHTON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 263,
+      "client_name": "ADENILSON",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-08-27",
+      "value": 85000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 264,
+      "client_name": "TIAGO RUBIA",
+      "city": "OLÍMPIA",
+      "contract_date": "2024-08-27",
+      "value": 142000.0,
+      "partner_name": "CREATIVE ARQUITETURA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 265,
+      "client_name": "PRIME",
+      "city": "BARRETOS",
+      "contract_date": "2024-09-01",
+      "value": 1575000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 266,
+      "client_name": "GILBERTO FRANZONI",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-09-20",
+      "value": 320000.0,
+      "partner_name": "JULIANA WAGNER",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 267,
+      "client_name": "DIROP",
+      "city": "SANTOS",
+      "contract_date": "2024-09-20",
+      "value": 290000.0,
+      "partner_name": "PROARQ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 268,
+      "client_name": "TONINHO",
+      "city": "CATANDUVA",
+      "contract_date": "2024-09-30",
+      "value": 170000.0,
+      "partner_name": "ANGELO E FAVERO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 269,
+      "client_name": "ANA GENTILE",
+      "city": "CATANDUVA",
+      "contract_date": "2024-10-15",
+      "value": 20000.0,
+      "partner_name": "ANGELO E FAVERO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 270,
+      "client_name": "TIMES - AREA COMUM",
+      "city": "BARRETOS",
+      "contract_date": "2024-10-15",
+      "value": 75000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 271,
+      "client_name": "PENTACORE",
+      "city": "BARRETOS",
+      "contract_date": "2024-10-15",
+      "value": 22500.0,
+      "partner_name": "CCON CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 272,
+      "client_name": "MENARA CONDOMÍNIO",
+      "city": "BARRETOS",
+      "contract_date": "2024-10-20",
+      "value": 102000.0,
+      "partner_name": "LASA EMPREEND",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 273,
+      "client_name": "ROMERO",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-10-31",
+      "value": 75000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 274,
+      "client_name": "CUIABANO LIMA - BRISE FUNDOS",
+      "city": "BARRETOS",
+      "contract_date": "2024-11-11",
+      "value": 40000.0,
+      "partner_name": "BIA GADIA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 275,
+      "client_name": "MARCOS BORGHI - PORTÃO",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-11-11",
+      "value": 50000.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 276,
+      "client_name": "RICARDO SANCHES",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-11-11",
+      "value": 150000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 277,
+      "client_name": "JOÃO MARQUES - DECK",
+      "city": "GUAÍRA",
+      "contract_date": "2024-11-11",
+      "value": 50000.0,
+      "partner_name": "RUAN MIELE",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 278,
+      "client_name": "MAURÍCIO DINARDI - CLINICA E CASA",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-11-13",
+      "value": 210000.0,
+      "partner_name": "MAURICIO DINARDI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 279,
+      "client_name": "FELIPE NAZARE",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2024-11-17",
+      "value": 766000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 280,
+      "client_name": "TIAGO - DI VITÓRIO",
+      "city": "OLÍMPIA",
+      "contract_date": "2024-11-17",
+      "value": 250000.0,
+      "partner_name": "CREATIVE ARQUITETURA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 281,
+      "client_name": "CESAR TEIXEIRA",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-11-20",
+      "value": 170000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 282,
+      "client_name": "ZÉ NETO",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-11-22",
+      "value": 900000.0,
+      "partner_name": "AYBA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 283,
+      "client_name": "CAIO CCON",
+      "city": "BARRETOS",
+      "contract_date": "2024-11-22",
+      "value": 67000.0,
+      "partner_name": "CCON CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 284,
+      "client_name": "RENAN MARIGUELLA - MUXARABI",
+      "city": "MONTE ALTO",
+      "contract_date": "2024-11-25",
+      "value": 180000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 285,
+      "client_name": "ALEXANDRE E BITHIS COUNTRY",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-11-25",
+      "value": 55000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 286,
+      "client_name": "CARLA VIZIACK (FERNANDO BALDAN)",
+      "city": "GUARIBA",
+      "contract_date": "2024-11-25",
+      "value": 46000.0,
+      "partner_name": "VIZIACK ARQ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 287,
+      "client_name": "FELIPE NAZARE - RIPADO GARAGEM",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2024-12-05",
+      "value": 67000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 288,
+      "client_name": "ADRIANA EUA",
+      "city": "FRONTEIRA",
+      "contract_date": "2024-12-09",
+      "value": 67000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 289,
+      "client_name": "RAFAEL NISIOKA",
+      "city": "CATANDUVA",
+      "contract_date": "2024-12-15",
+      "value": 100000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 290,
+      "client_name": "JEAN PV",
+      "city": "BEBEDOURO",
+      "contract_date": "2024-12-15",
+      "value": 10000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 291,
+      "client_name": "REBECA MOURA",
+      "city": "AVARÉ",
+      "contract_date": "2025-01-05",
+      "value": 150000.0,
+      "partner_name": "MARIANA MARAN",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 292,
+      "client_name": "THIAGO JOVERNO",
+      "city": "CATANDUVA",
+      "contract_date": "2025-01-09",
+      "value": 52000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 293,
+      "client_name": "BRUNO PALHARINI",
+      "city": "POTIRENDABA",
+      "contract_date": "2025-01-31",
+      "value": 390000.0,
+      "partner_name": "BRUNA MARTINS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 294,
+      "client_name": "PEDRO GARCIA",
+      "city": "BARRETOS",
+      "contract_date": "2025-01-31",
+      "value": 35000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 295,
+      "client_name": "RENATA FALCÃO",
+      "city": "BARRETOS",
+      "contract_date": "2025-01-31",
+      "value": 160000.0,
+      "partner_name": "IVAN SMOCKEL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 296,
+      "client_name": "CAIO DE LA MARTA",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-02-05",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 297,
+      "client_name": "ANDRÉ LEITE (TANIA)",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-02-10",
+      "value": 75000.0,
+      "partner_name": "MARIANNA LIMA",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 298,
+      "client_name": "ODEMAR",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-02-28",
+      "value": 350000.0,
+      "partner_name": "ALINE CAMARGO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 299,
+      "client_name": "KITS SACADAS TIMES",
+      "city": "BARRETOS",
+      "contract_date": "2025-03-05",
+      "value": 50000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 300,
+      "client_name": "GUILHERME E ANA",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-03-10",
+      "value": 96000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 301,
+      "client_name": "CLOVIS",
+      "city": "BARRETOS",
+      "contract_date": "2025-03-12",
+      "value": 125000.0,
+      "partner_name": "TAÍS NOGUEIRA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 302,
+      "client_name": "RODRIGO BARBOSA DOS SANTOS",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-03-20",
+      "value": 23000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 303,
+      "client_name": "ISR AGRÍCOLA",
+      "city": "BARRETOS",
+      "contract_date": "2025-03-20",
+      "value": 180000.0,
+      "partner_name": "RAQUEL ESTEVES",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 304,
+      "client_name": "IBIS",
+      "city": "MOGI GUAÇU",
+      "contract_date": "2025-03-20",
+      "value": 700000.0,
+      "partner_name": "SOUZA MARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 305,
+      "client_name": "IBIS",
+      "city": "PATROCINIO",
+      "contract_date": "2025-03-20",
+      "value": 345000.0,
+      "partner_name": "SOUZA MARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 306,
+      "client_name": "IBIS",
+      "city": "LIMEIRA",
+      "contract_date": "2025-03-20",
+      "value": 595000.0,
+      "partner_name": "SOUZA MARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 307,
+      "client_name": "WAGNER E CRISTINA BENELLI",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-03-25",
+      "value": 195000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 308,
+      "client_name": "IVAN SMOCKEL",
+      "city": "BARRETOS",
+      "contract_date": "2025-03-25",
+      "value": 82000.0,
+      "partner_name": "IVAN SMOCKEL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 309,
+      "client_name": "NADIA",
+      "city": "MOGI DAS CRUZES",
+      "contract_date": "2025-03-26",
+      "value": 175000.0,
+      "partner_name": "AYBA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 310,
+      "client_name": "CESAR TEIXEIRA - ETAPA 2",
+      "city": "FRONTEIRA",
+      "contract_date": "2025-04-01",
+      "value": 130000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 311,
+      "client_name": "MICHELLE FERNANDES",
+      "city": "BARRETOS",
+      "contract_date": "2025-04-07",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 312,
+      "client_name": "LOJAS PAULMEN",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-04-25",
+      "value": 115000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 313,
+      "client_name": "IAGO",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-04-25",
+      "value": 70000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 314,
+      "client_name": "ANDRÉ FERREIRA - ACM E GC",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-04-25",
+      "value": 66000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 315,
+      "client_name": "HENRIQUE E JULIANA",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-04-28",
+      "value": 57000.0,
+      "partner_name": "JANELA ARQUITETOS",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 316,
+      "client_name": "RAFAEL IQUEGAMI",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-04-28",
+      "value": 113000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 317,
+      "client_name": "RAFAEL ARANTES",
+      "city": "VOTUPORANGA",
+      "contract_date": "2025-04-30",
+      "value": 213000.0,
+      "partner_name": "WALTER",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 318,
+      "client_name": "CARLOS MEINBERG - CASA 4",
+      "city": "BARRETOS",
+      "contract_date": "2025-04-30",
+      "value": 54000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 319,
+      "client_name": "ROBSON FUNERÁRIA",
+      "city": "MONTE ALTO",
+      "contract_date": "2025-05-13",
+      "value": 161000.0,
+      "partner_name": "MARCELO LANFREDI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 320,
+      "client_name": "TONINHO E MONIQUE PORT",
+      "city": "CATANDUVA",
+      "contract_date": "2025-05-23",
+      "value": 30000.0,
+      "partner_name": "ANGELO E FAVERO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 321,
+      "client_name": "ERALDO",
+      "city": "IBITINGA",
+      "contract_date": "2025-05-23",
+      "value": 192000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 322,
+      "client_name": "GUILHERME E ANA - PORTAS ADC",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-05-23",
+      "value": 10000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 323,
+      "client_name": "BRENO DUSSO",
+      "city": "CATANDUVA",
+      "contract_date": "2025-05-31",
+      "value": 390000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 324,
+      "client_name": "NIWTON E RENATA",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-05-31",
+      "value": 45000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 325,
+      "client_name": "FERNANDO VALERIO",
+      "city": "TAQUARITINGA",
+      "contract_date": "2025-06-02",
+      "value": 370000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 326,
+      "client_name": "EVERTON E DANDARA",
+      "city": "MARAPOAMA",
+      "contract_date": "2025-06-25",
+      "value": 186000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 327,
+      "client_name": "LUCAS MALAGUTTI",
+      "city": "MONTE ALTO",
+      "contract_date": "2025-06-25",
+      "value": 55000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 328,
+      "client_name": "JF BRICKS (PENT HOUSE)",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-06-25",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 329,
+      "client_name": "RAQUEL E MARCIO",
+      "city": "ESTRELA BARRA",
+      "contract_date": "2025-07-04",
+      "value": 60000.0,
+      "partner_name": "MARCO LEMOS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 330,
+      "client_name": "DURVALINO",
+      "city": "TAQUARITINGA",
+      "contract_date": "2025-07-07",
+      "value": 75000.0,
+      "partner_name": "CASSIO 44 ARQ",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 331,
+      "client_name": "VAGNER",
+      "city": "VOTUPORANGA",
+      "contract_date": "2025-07-07",
+      "value": 94000.0,
+      "partner_name": "WALTER",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 332,
+      "client_name": "REGIS",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-07-08",
+      "value": 90000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 333,
+      "client_name": "PAULO OKUMA",
+      "city": "FERNANDÓPOLIS",
+      "contract_date": "2025-07-25",
+      "value": 350000.0,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 334,
+      "client_name": "GRACIANOS",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-07-25",
+      "value": 168000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 335,
+      "client_name": "MICHELLE FERNANDES - ETAPA 2",
+      "city": "BARRETOS",
+      "contract_date": "2025-07-25",
+      "value": 25000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 336,
+      "client_name": "ADHEMAR",
+      "city": "JABOTICABAL",
+      "contract_date": "2025-07-28",
+      "value": 276000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 337,
+      "client_name": "TONINHO E GISLAINE",
+      "city": "CATANDUVA",
+      "contract_date": "2025-07-31",
+      "value": 140000.0,
+      "partner_name": "ANGELO E FAVERO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 338,
+      "client_name": "TRAMPOLIM PARK",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-07-31",
+      "value": 110000.0,
+      "partner_name": "JUNIOR AGUIAR",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 339,
+      "client_name": "JOÃO PAGOTTO",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-07-31",
+      "value": 210000.0,
+      "partner_name": "THIAGO BACHEGA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 340,
+      "client_name": "JOÃO IQUEGAMI",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-08-01",
+      "value": 80000.0,
+      "partner_name": "CREATIVE ARQUITETURA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 341,
+      "client_name": "NOEMIA",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-08-12",
+      "value": 50000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 342,
+      "client_name": "RICARDO SANCHES - RIPADOS",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-08-25",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 343,
+      "client_name": "CÉSAR TEIXEIRA - GC",
+      "city": "FRONTEIRA",
+      "contract_date": "2025-08-25",
+      "value": 45000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 344,
+      "client_name": "GU ADV",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-08-25",
+      "value": 135000.0,
+      "partner_name": "THAIS REGINA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 345,
+      "client_name": "FERNANDO MICENO",
+      "city": "BARRETOS",
+      "contract_date": "2025-08-29",
+      "value": 100000.0,
+      "partner_name": "ARIENE RP",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 346,
+      "client_name": "ALINE E JOÃO",
+      "city": "IBITINGA",
+      "contract_date": "2025-08-29",
+      "value": 85000.0,
+      "partner_name": "YVES SARAIVA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 347,
+      "client_name": "SILVANO - EDIFÍCIO",
+      "city": "BARRETOS",
+      "contract_date": "2025-08-29",
+      "value": 200000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 348,
+      "client_name": "MARCOS SANCHES",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-09-07",
+      "value": 95000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 349,
+      "client_name": "DELCIO",
+      "city": "FERNANDÓPOLIS",
+      "contract_date": "2025-09-10",
+      "value": 140000.0,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 350,
+      "client_name": "JOÃO PAULO",
+      "city": "BARRETOS",
+      "contract_date": "2025-09-10",
+      "value": 15000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 351,
+      "client_name": "LEANDRO GUATELI - ESQUADRIAS",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-09-21",
+      "value": 270000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 352,
+      "client_name": "THIAGO PRADO",
+      "city": "AVARÉ",
+      "contract_date": "2025-09-21",
+      "value": 390000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 353,
+      "client_name": "NAIANA",
+      "city": "SALTO",
+      "contract_date": "2025-09-22",
+      "value": 655000.0,
+      "partner_name": "MARIANA MARAN",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 354,
+      "client_name": "ODEMAR - MUDANÇAS",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-09-24",
+      "value": 75000.0,
+      "partner_name": "ALINE CAMARGO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 355,
+      "client_name": "TIAGO PESSOA - QUINTA DO LAGO",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2025-09-24",
+      "value": 70000.0,
+      "partner_name": "CREATIVE ARQUITETURA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 356,
+      "client_name": "CAIO MARTINS",
+      "city": "VOTUPORANGA",
+      "contract_date": "2025-09-25",
+      "value": 102000.0,
+      "partner_name": "MARCO LEMOS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 357,
+      "client_name": "NATALIA CARUZO",
+      "city": "MATÃO",
+      "contract_date": "2025-10-03",
+      "value": 110000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 358,
+      "client_name": "MAURO SANTIM",
+      "city": "SÃO CARLOS",
+      "contract_date": "2025-10-04",
+      "value": 438000.0,
+      "partner_name": "DIAMOND",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 359,
+      "client_name": "ANTONIO BELUCCI",
+      "city": "IBITINGA",
+      "contract_date": "2025-10-13",
+      "value": 154000.0,
+      "partner_name": "GEDIELSON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 360,
+      "client_name": "ALFREDO CIARLÉGIO (LONDON E CAMBUI)",
+      "city": "IBITINGA",
+      "contract_date": "2025-10-13",
+      "value": 150000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 361,
+      "client_name": "ROBERTO CHAIM",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-10-13",
+      "value": 20000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 362,
+      "client_name": "JULIANA VAZ",
+      "city": "VOTUPORANGA",
+      "contract_date": "2025-10-20",
+      "value": 280000.0,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 363,
+      "client_name": "DANIEL E BARBARA",
+      "city": "RIBEIRÃO PRETO",
+      "contract_date": "2025-10-20",
+      "value": 290000.0,
+      "partner_name": "FABIANO HAYASAKI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 364,
+      "client_name": "MADE IN BRASIL",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2025-10-20",
+      "value": 107000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 365,
+      "client_name": "CÉSAR TEIXEIRA - PG ADICIONAIS",
+      "city": "FRONTEIRA",
+      "contract_date": "2025-10-28",
+      "value": 22000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 366,
+      "client_name": "IZABEL ARDENGUI",
+      "city": "COLINA",
+      "contract_date": "2025-10-28",
+      "value": 15000.0,
+      "partner_name": "SILVIO CATALANI",
+      "color": "VERMELHO",
+      "classification": 1,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 367,
+      "client_name": "ADRIANO MATTA",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2025-10-29",
+      "value": 118000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 368,
+      "client_name": "ELENITA - GUARDA CORPO",
+      "city": "PLANURA",
+      "contract_date": "2025-11-15",
+      "value": 92000.0,
+      "partner_name": "BIA GADIA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 369,
+      "client_name": "MARCIO HORTENSE - ADICIONAIS",
+      "city": "BORBOREMA",
+      "contract_date": "2025-11-15",
+      "value": 20000.0,
+      "partner_name": "LEDER FERREIRA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 370,
+      "client_name": "JEFERSSON NYL - ACM",
+      "city": "ITU",
+      "contract_date": "2025-11-20",
+      "value": 48000.0,
+      "partner_name": "JEFERSSON NYL",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 371,
+      "client_name": "MARCELO DINARDI - RIPADOS CLINICA",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-11-20",
+      "value": 35000.0,
+      "partner_name": "MAURICIO DINARDI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 372,
+      "client_name": "CASA CONCRETA",
+      "city": "ITU",
+      "contract_date": "2025-11-24",
+      "value": 410000.0,
+      "partner_name": "JEFERSSON NYL",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 373,
+      "client_name": "EDIFÍCIO HOPE - ADICIONAIS",
+      "city": "BARRETOS",
+      "contract_date": "2025-11-25",
+      "value": 16000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 374,
+      "client_name": "TOCO E KELLY",
+      "city": "IBITINGA",
+      "contract_date": "2025-11-29",
+      "value": 135000.0,
+      "partner_name": "GEDIELSON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 375,
+      "client_name": "JOÃO GABRIEL",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-12-03",
+      "value": 137000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 376,
+      "client_name": "LEANDRO ANASTÁCIO",
+      "city": "BARRETOS",
+      "contract_date": "2025-12-05",
+      "value": 56000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 377,
+      "client_name": "GU ADV - ADICIONAIS",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-12-05",
+      "value": 15000.0,
+      "partner_name": "THAIS REGINA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 378,
+      "client_name": "EDIFÍCIO JARDINS",
+      "city": "MATÃO",
+      "contract_date": "2025-12-05",
+      "value": 900000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 379,
+      "client_name": "JOÃO IQUEGAMI - ACM E INTERNAS",
+      "city": "OLÍMPIA",
+      "contract_date": "2025-12-08",
+      "value": 81600.0,
+      "partner_name": "CREATIVE ARQUITETURA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 380,
+      "client_name": "ALEXANDRE",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2025-12-09",
+      "value": 193000.0,
+      "partner_name": "ALEXANDRE CAROTINI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 381,
+      "client_name": "EMÍLIA E ZENILDO",
+      "city": "TAQUARITINGA",
+      "contract_date": "2025-12-16",
+      "value": 223000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 382,
+      "client_name": "GABRIEL VALE",
+      "city": "IBITINGA",
+      "contract_date": "2025-12-20",
+      "value": 360000.0,
+      "partner_name": "JULIO LOPES",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 383,
+      "client_name": "TAMARA E WILLIAN",
+      "city": "IBITINGA",
+      "contract_date": "2025-12-20",
+      "value": 90000.0,
+      "partner_name": "JULIO LOPES",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 384,
+      "client_name": "EDÍFICIO MONTE CARLO",
+      "city": "CATANDUVA",
+      "contract_date": "2025-12-23",
+      "value": 45000.0,
+      "partner_name": "RITA RAMOS",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 385,
+      "client_name": "MARCELO DINARDI",
+      "city": "BEBEDOURO",
+      "contract_date": "2025-12-23",
+      "value": 180000.0,
+      "partner_name": "MAURICIO DINARDI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 386,
+      "client_name": "SUELEN",
+      "city": "VOTUPORANGA",
+      "contract_date": "2026-01-14",
+      "value": 230000.0,
+      "partner_name": "CADU CAVALARI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 387,
+      "client_name": "SILVIA BERNADETE",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-01-16",
+      "value": 26000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 388,
+      "client_name": "EMERSON MENGUE",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-01-19",
+      "value": 40000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 389,
+      "client_name": "DAYANE TRUCULO",
+      "city": "BARRETOS",
+      "contract_date": "2026-01-20",
+      "value": 156000.0,
+      "partner_name": "CAMILA CAVESAN",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 390,
+      "client_name": "EVERTON E DANDARA",
+      "city": "MARAPOAMA",
+      "contract_date": "2026-01-20",
+      "value": 83000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 391,
+      "client_name": "MARCOS SANCHES",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-01-23",
+      "value": 19000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 392,
+      "client_name": "DAIANE CORÓ",
+      "city": "CATANDUVA",
+      "contract_date": "2026-01-30",
+      "value": 13000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 393,
+      "client_name": "GiSELE KROGER",
+      "city": "SÃO PAULO",
+      "contract_date": "2026-02-11",
+      "value": 130000.0,
+      "partner_name": "MARIANA MARAN",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 394,
+      "client_name": "RICARDO E CÁSSIA",
+      "city": "PINDORAMA",
+      "contract_date": "2026-02-18",
+      "value": 40000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 395,
+      "client_name": "ROENI PIROLLA",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-02-26",
+      "value": 96000.0,
+      "partner_name": "ROENI PIROLLA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 396,
+      "client_name": "PORTAL BUSINESS",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-02-28",
+      "value": 135000.0,
+      "partner_name": "JF BRICKS",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 397,
+      "client_name": "MARIA JOSÉ",
+      "city": "PITANGUEIRAS",
+      "contract_date": "2026-03-01",
+      "value": 23000.0,
+      "partner_name": "IVO GAMBIRASI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 398,
+      "client_name": "HEDERSON",
+      "city": "CATANDUVA",
+      "contract_date": "2026-03-02",
+      "value": 36000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 399,
+      "client_name": "MADISON",
+      "city": "FRANCA",
+      "contract_date": "2026-03-04",
+      "value": 950000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 400,
+      "client_name": "SOHO",
+      "city": "BARRETOS",
+      "contract_date": "2026-03-04",
+      "value": 89000.0,
+      "partner_name": "BLUE CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 401,
+      "client_name": "ANA E HUGO",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-03-06",
+      "value": 200000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 402,
+      "client_name": "ALEXANDRE",
+      "city": "BARRETOS",
+      "contract_date": "2026-03-06",
+      "value": 36000.0,
+      "partner_name": "THIAGO EMERICH",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 403,
+      "client_name": "CONGREGAÇÃO CRISTÃ NO BRASIL",
+      "city": "ESTRELA D'OESTE",
+      "contract_date": "2026-03-10",
+      "value": 285000.0,
+      "partner_name": "MARCO LEMOS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 404,
+      "client_name": "ALFREDO CIARLÉGIO - PIVO + GC",
+      "city": "IBITINGA",
+      "contract_date": "2026-03-10",
+      "value": 20000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 405,
+      "client_name": "MICHELI E JULIO",
+      "city": "PRADÓPOLIS",
+      "contract_date": "2026-03-18",
+      "value": 95000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 406,
+      "client_name": "FERNANDA",
+      "city": "IBITINGA",
+      "contract_date": "2026-03-18",
+      "value": 73000.0,
+      "partner_name": "YVES SARAIVA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 407,
+      "client_name": "ADRIANA E JUAREZ",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-03-20",
+      "value": 316000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 408,
+      "client_name": "PICADOS",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-03-20",
+      "value": 95000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 409,
+      "client_name": "CONGREGAÇÃO CRISTÃ NO BRASIL - ANEXO",
+      "city": "BARRETOS",
+      "contract_date": "2026-03-20",
+      "value": 90000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 410,
+      "client_name": "HERLI DONIZETE",
+      "city": "PORTO FERREIRA",
+      "contract_date": "2026-03-20",
+      "value": 90000.0,
+      "partner_name": "REGINALDO",
+      "color": "AZUL",
+      "classification": 4,
+      "segment": "EQUIPE COMERCIAL"
+    },
+    {
+      "excel_row": 411,
+      "client_name": "BRINO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-03-24",
+      "value": 215000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 412,
+      "client_name": "JONNY CHAGAS",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-03-24",
+      "value": 158000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 413,
+      "client_name": "UBS",
+      "city": "BARRETOS",
+      "contract_date": "2026-03-26",
+      "value": 160000.0,
+      "partner_name": "PRISMA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 414,
+      "client_name": "DANILO LOPES",
+      "city": "PIRANGI",
+      "contract_date": "2026-03-26",
+      "value": 10000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 415,
+      "client_name": "IGREJA NOSSA SRA",
+      "city": "PIRANGI",
+      "contract_date": "2026-03-26",
+      "value": 10000.0,
+      "partner_name": "ANDREZA PASSILONGO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 416,
+      "client_name": "ANDRESA E LUIS HENRIQUE",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-03-27",
+      "value": 107000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 417,
+      "client_name": "VALDICEIA",
+      "city": "BARRINHA",
+      "contract_date": "2026-03-27",
+      "value": 74000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 418,
+      "client_name": "CARLOS MATTOS",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-03-31",
+      "value": 85000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 419,
+      "client_name": "ABNER",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-04-02",
+      "value": 18000.0,
+      "partner_name": "DUDA PETROCCHI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 420,
+      "client_name": "RICARDO SANCHES - ARMÁRIOS",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-04-02",
+      "value": 8000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 421,
+      "client_name": "ANA E FLÁVIO",
+      "city": "OLÍMPIA",
+      "contract_date": "2026-04-05",
+      "value": 180000.0,
+      "partner_name": "BARBARA BALATORI",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 422,
+      "client_name": "MARCELO BUSCARIOLLO",
+      "city": "BARRETOS",
+      "contract_date": "2026-04-05",
+      "value": 94000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 423,
+      "client_name": "LEANDRO GUATELI - MUXARABIS",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-04-10",
+      "value": 105000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 424,
+      "client_name": "WESLEY E CAMILA",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-04-10",
+      "value": 58000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 425,
+      "client_name": "JOSÉ KIOSHI",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-04-20",
+      "value": 175000.0,
+      "partner_name": "MURILO FURLANETTO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 426,
+      "client_name": "LIA CAVICHIOLLI",
+      "city": "MATÃO",
+      "contract_date": "2026-04-30",
+      "value": 800000.0,
+      "partner_name": "ADM ADMINISTRADORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 427,
+      "client_name": "EDÍFICIO MONTE CARLO - PT2",
+      "city": "CATANDUVA",
+      "contract_date": "2026-04-30",
+      "value": 10000.0,
+      "partner_name": "RITA RAMOS",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 428,
+      "client_name": "WANDER DONALDO",
+      "city": "BARRETOS",
+      "contract_date": "2026-04-30",
+      "value": 7500.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 429,
+      "client_name": "LUIS FERNANDO",
+      "city": "PORTO FELIZ",
+      "contract_date": "2026-05-03",
+      "value": 500000.0,
+      "partner_name": "AYBA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 430,
+      "client_name": "BRUNA E LEANDRO",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-05-06",
+      "value": 17200.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 431,
+      "client_name": "IGREJA JESUS MISERICORDIOSO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-05-08",
+      "value": 47000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EQUIPE COMERCIAL"
+    },
+    {
+      "excel_row": 432,
+      "client_name": "JEAN GOMES",
+      "city": "IBITINGA",
+      "contract_date": "2026-05-08",
+      "value": 70000.0,
+      "partner_name": "GEDIELSON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 433,
+      "client_name": "EDSON LOPES",
+      "city": "BARRETOS",
+      "contract_date": "2026-05-11",
+      "value": 180000.0,
+      "partner_name": "NAYARA ORLOVIKS",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 434,
+      "client_name": "PLATZ",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2026-05-12",
+      "value": 240000.0,
+      "partner_name": "TARRAF",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 435,
+      "client_name": "ROGERIO KROGER",
+      "city": "SÃO PAULO",
+      "contract_date": "2026-05-13",
+      "value": 42000.0,
+      "partner_name": "ROGÉRIO KROGER",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 436,
+      "client_name": "MARQUINHO BORGHI",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2026-05-14",
+      "value": 8000.0,
+      "partner_name": "PROSPECÇÃO RENAN",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 437,
+      "client_name": "CAIO NUNES",
+      "city": "BARRETOS",
+      "contract_date": "2026-05-15",
+      "value": 116000.0,
+      "partner_name": "CCON CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 438,
+      "client_name": "MURILO TAKADA",
+      "city": "GUAÍRA",
+      "contract_date": "2026-05-21",
+      "value": 51800.0,
+      "partner_name": "RUAN MIELE",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 439,
+      "client_name": "PINGUIM",
+      "city": "ITÁPOLIS",
+      "contract_date": "2026-05-21",
+      "value": 240000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 440,
+      "client_name": "OLIVIO SCAMATI",
+      "city": "VOTUPORANGA",
+      "contract_date": "2026-05-25",
+      "value": 43800.0,
+      "partner_name": "VM ARQUITETURA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 441,
+      "client_name": "SILVIO NAKADA",
+      "city": "IBITINGA",
+      "contract_date": "2026-05-25",
+      "value": 27000.0,
+      "partner_name": "GEDIELSON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 442,
+      "client_name": "CRISTINA FUGITA",
+      "city": "FRONTEIRA",
+      "contract_date": "2026-05-28",
+      "value": 410000.0,
+      "partner_name": "FABIOLA CONSOLI",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 443,
+      "client_name": "ALBERTO SETUBAL",
+      "city": "SÃO PAULO",
+      "contract_date": "2026-05-28",
+      "value": 13800.0,
+      "partner_name": "AYBA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 444,
+      "client_name": "LIDIANE DIAS",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2026-05-29",
+      "value": 205000.0,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 445,
+      "client_name": "NAIANA E MARCELO PAULUSSI (GUARDA CORPO PISCINA) - SALTO",
+      "city": "SALTO",
+      "contract_date": "2026-06-02",
+      "value": 5652.0,
+      "partner_name": "MARIANA MARAN",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 446,
+      "client_name": "LUCAS BOVO",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2026-06-05",
+      "value": 336000.0,
+      "partner_name": "MACHADO E AUGUSTO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 447,
+      "client_name": "FERNANDO VALERIO (DIFERENÇA INTEGRADAS)",
+      "city": "TAQUARITINGA",
+      "contract_date": "2026-06-05",
+      "value": 14000.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 448,
+      "client_name": "ALFREDO CIARLEGLIO (PORTA P5 E ENTRADA) - RESIDENCIAL CAMBUÍ IBITINGA",
+      "city": "IBITINGA",
+      "contract_date": "2026-06-08",
+      "value": 23700.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 449,
+      "client_name": "ALFREDO CIARLEGLIO (PORTA P8) - RESIDENCIAL LONDON IBITINGA",
+      "city": "IBITINGA",
+      "contract_date": "2026-06-08",
+      "value": 11300.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 450,
+      "client_name": "EDIFÍCIO RADIUM (REVISÃO PELE DE VIDRO) - BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2026-06-09",
+      "value": 2915.0,
+      "partner_name": "VOLUME ENGENHARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 451,
+      "client_name": "RUAN MIELE (CLIENTE FINANCIAMENTO) - GUAÍRA",
+      "city": "GUAÍRA",
+      "contract_date": "2026-06-11",
+      "value": 7600.0,
+      "partner_name": "RUAN MIELE",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 452,
+      "client_name": "DELCIO FERNANDES DE AZEVEDO (ALTERAÇÃO J11 E P16) - PEDRANÓPOLIS",
+      "city": "PEDRANÓPOLIS",
+      "contract_date": "2026-06-11",
+      "value": 2862.93,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 453,
+      "client_name": "DEBORA CHAIM",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2026-06-12",
+      "value": 131000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 454,
+      "client_name": "ANTONIO NOGUEIRA",
+      "city": "GUAÍRA",
+      "contract_date": "2026-06-12",
+      "value": 47000.0,
+      "partner_name": "RUAN MIELE",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 455,
+      "client_name": "ANDRÉ SAPORETTI (PORTINHOLA) - RIBEIRÃO PRETO",
+      "city": "RIBEIRÃO PRETO",
+      "contract_date": "2026-06-16",
+      "value": 456.0,
+      "partner_name": "OSVALTE BOVONI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 456,
+      "client_name": "ALESSANDRA BARROS (GC + ADICIONAIS)",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-06-20",
+      "value": 40000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 457,
+      "client_name": "JULIO AMORIM",
+      "city": "BARRINHA",
+      "contract_date": "2026-06-22",
+      "value": 105000.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 458,
+      "client_name": "MIRIAM ALVES",
+      "city": "OLÍMPIA",
+      "contract_date": "2026-06-22",
+      "value": 40650.0,
+      "partner_name": "GABRIELE ASSUNÇÃO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 459,
+      "client_name": "DANIELA E MAURÍLIO - CATANDUVA",
+      "city": "CATANDUVA",
+      "contract_date": "2026-06-22",
+      "value": 37000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 460,
+      "client_name": "ELENITA BÉRGAMO (MOTOR PORTÃO) - PLANURA",
+      "city": "PLANURA",
+      "contract_date": "2026-06-24",
+      "value": 11800.0,
+      "partner_name": "AIGON AFONSO ARQUITETO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 461,
+      "client_name": "EMILIO OLIVEIRA",
+      "city": "OLÍMPIA",
+      "contract_date": "2026-06-25",
+      "value": 176000.0,
+      "partner_name": "THIAGO BACHEGA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 462,
+      "client_name": "MURILO E HELEN",
+      "city": "IBITINGA",
+      "contract_date": "2026-06-25",
+      "value": 200000.0,
+      "partner_name": "GEDIELSON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 463,
+      "client_name": "JULIANA PADOVAN - BEBEDOURO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-06-25",
+      "value": 3460.0,
+      "partner_name": "LEITE STORE - ARQUITETURA CRIATIVA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 464,
+      "client_name": "BRUNA E LEANDRO (PORTINHOLA) - SERTÃOZINHO",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-06-26",
+      "value": 800.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 465,
+      "client_name": "ALBERTO SETUBAL",
+      "city": "SÃO PAULO",
+      "contract_date": "2026-06-30",
+      "value": 120000.0,
+      "partner_name": "AYBA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 466,
+      "client_name": "PRO FITNESS",
+      "city": "SÃO CARLOS",
+      "contract_date": "2026-06-30",
+      "value": 50000.0,
+      "partner_name": "BRUNA CAMARGO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 467,
+      "client_name": "MAURÍCIO DINARDI (PORTINHOLA) - BEBEDOURO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-06-30",
+      "value": 755.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EQUIPE COMERCIAL"
+    },
+    {
+      "excel_row": 468,
+      "client_name": "LIDIANE E EDUARDO (FIXO ESCADA) - SÃO JOSÉ DO RIO PRETO",
+      "city": "SÃO JOSE DO RIO PRETO",
+      "contract_date": "2026-06-30",
+      "value": 4800.0,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 469,
+      "client_name": "RESIDENCIAL RADIUM (ADICIONAL VENEZIANA VENTILADA) - BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2026-06-30",
+      "value": 1768.0,
+      "partner_name": "VOLUME ENGENHARIA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 470,
+      "client_name": "NATALIA CARUZO",
+      "city": "MATÃO",
+      "contract_date": "2026-07-01",
+      "value": 27000.0,
+      "partner_name": "ADM ADMINISTRADORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EMPREENDEDOR"
+    },
+    {
+      "excel_row": 471,
+      "client_name": "IGREJA JESUS MISERICORDIOSO (ALTERAÇÕES) - BEBEDOURO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-07-02",
+      "value": 1900.0,
+      "partner_name": "EDEVALDO CONSTRUTORA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "CONSTRUTORA"
+    },
+    {
+      "excel_row": 472,
+      "client_name": "RENATA FALCÃO FRANCISCO (CLARABÓIA) - BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2026-07-06",
+      "value": 4967.0,
+      "partner_name": "SOL ARQUITETURA",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 473,
+      "client_name": "HENDERSSON (ADICIONAL ACM)",
+      "city": "CATANDUVA",
+      "contract_date": "2026-07-08",
+      "value": 7888.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 474,
+      "client_name": "LUCAS SANTANA",
+      "city": "OLÍMPIA",
+      "contract_date": "2026-07-15",
+      "value": 15000.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EQUIPE COMERCIAL"
+    },
+    {
+      "excel_row": 475,
+      "client_name": "GUTO E LARISSA",
+      "city": "OLÍMPIA",
+      "contract_date": "2026-07-15",
+      "value": 113000.0,
+      "partner_name": "ABITARE ARQUITETURA E ENGENHARIA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 476,
+      "client_name": "CLAUDIA FERRO - SÃO CARLOS",
+      "city": "SÃO CARLOS",
+      "contract_date": "2026-07-15",
+      "value": 21800.0,
+      "partner_name": "ENG. CARLOS ANGELO DA SILVA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 477,
+      "client_name": "OLÍVIO SCAMATTI",
+      "city": "VOTUPORANGA",
+      "contract_date": "2026-07-16",
+      "value": 41000.0,
+      "partner_name": "VM ARQUITETURA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 478,
+      "client_name": "JOSÉ KIOSHE JUNIOR (PORTINHOLAS) - BEBEDOURO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-07-20",
+      "value": 3500.0,
+      "partner_name": "MURILO FURLANETTO",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 479,
+      "client_name": "JOÃO BARALDI",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2026-07-23",
+      "value": 96000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 480,
+      "client_name": "ACADEMIA PRÓ FITNESS (ADICIONAIS) - SÃO CARLOS",
+      "city": "SÃO CARLOS",
+      "contract_date": "2026-07-23",
+      "value": 2161.0,
+      "partner_name": "BRUNA CAMARGO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 481,
+      "client_name": "EVERTON DUARTE (ADICIONAL GC)",
+      "city": "MARAPOAMA",
+      "contract_date": "2026-07-27",
+      "value": 9500.0,
+      "partner_name": "JARBAS BELOTTI",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 482,
+      "client_name": "NIWTON E RENATA",
+      "city": "MONTE AZUL PTA",
+      "contract_date": "2026-07-27",
+      "value": 26000.0,
+      "partner_name": "LAHIS CHAIM",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 483,
+      "client_name": "CLAUDIA E JOAO",
+      "city": "BEBEDOURO",
+      "contract_date": "2026-07-29",
+      "value": 42000.0,
+      "partner_name": "DANILO HERCULANO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 484,
+      "client_name": "LUIZ CARLOS MORETTO",
+      "city": "MATÃO",
+      "contract_date": "2026-07-29",
+      "value": 7500.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EQUIPE COMERCIAL"
+    },
+    {
+      "excel_row": 485,
+      "client_name": "EDSON FERNANDES",
+      "city": "VOTUPORANGA",
+      "contract_date": "2026-07-30",
+      "value": 53556.0,
+      "partner_name": "VM ARQUITETURA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 486,
+      "client_name": "CAMILA ANSELONI",
+      "city": "SERTÃOZINHO",
+      "contract_date": "2026-07-30",
+      "value": 17000.0,
+      "partner_name": "HR ARQUITETURA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 487,
+      "client_name": "ABRAÃO E NÁDIA",
+      "city": "IBITINGA",
+      "contract_date": "2026-07-30",
+      "value": 280000.0,
+      "partner_name": "GEDIELSON",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 488,
+      "client_name": "MARCELO BUSCARIOLLO (PORTA ADICIONAL) - BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2026-07-30",
+      "value": 2357.0,
+      "partner_name": "EQUIPE COMERCIAL",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "EQUIPE COMERCIAL"
+    },
+    {
+      "excel_row": 489,
+      "client_name": "DELCIO (GC +RIPADOS)",
+      "city": "PEDRANÓPOLIS",
+      "contract_date": "2026-07-31",
+      "value": 169000.0,
+      "partner_name": "ALINE CARARETO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 490,
+      "client_name": "FERNANDO E LÍVIA MICENO (ALTERAÇÃO CX.5) - BARRETOS",
+      "city": "BARRETOS",
+      "contract_date": "2026-08-06",
+      "value": 5743.0,
+      "partner_name": "WILSON BONATELLI ARQUITETO E URBANISTA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 491,
+      "client_name": "RODRIGO E FABI - SÃO CARLOS",
+      "city": "SÃO CARLOS",
+      "contract_date": "2026-08-07",
+      "value": 270000.0,
+      "partner_name": "BRUNA CAMARGO",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 492,
+      "client_name": "MICHELI E JULIO (ALTERAÇÃO PORTA LAVANDERIA E CLARABÓIA) - PRADÓPOLIS",
+      "city": "PRADÓPOLIS",
+      "contract_date": "2026-08-07",
+      "value": 10996.0,
+      "partner_name": "ALESSANDRA BARROS",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 493,
+      "client_name": "GABRIELA E CARLOS - CAJOBI",
+      "city": "CAJOBI",
+      "contract_date": "2026-08-07",
+      "value": 135000.0,
+      "partner_name": "MARCIO ARAUJO",
+      "color": "AMARELO",
+      "classification": 3,
+      "segment": "ARQUITETO"
+    },
+    {
+      "excel_row": 494,
+      "client_name": "CLAUDIA FERRO (ALTERAÇÃO) - SÃO CARLOS",
+      "city": "SÃO CARLOS",
+      "contract_date": "2026-08-10",
+      "value": 7504.0,
+      "partner_name": "ENG. CARLOS ANGELO DA SILVA",
+      "color": "AZUL",
+      "classification": 2,
+      "segment": "ENGENHEIRO"
+    },
+    {
+      "excel_row": 495,
+      "client_name": "GABRIELA PEGURIER",
+      "city": "SÃO PAULO",
+      "contract_date": "2026-08-17",
+      "value": 12000.0,
+      "partner_name": "AYBA CONSTRUTORA",
+      "color": "VERDE",
+      "classification": 4,
+      "segment": "CONSTRUTORA"
+    }
+  ],
+  "assignments": [
+    {
+      "partner_name": "MARIANNA LIMA",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "MAYRA BARCELOS (VILLIGER ARQ)",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "TAÍS NOGUEIRA",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "MONISE ULIAN",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "THAIS REGINA",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CARLA VIZIACK",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CREATIVE ARQUITETURA",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "JOÃO VINICIUS OLIMPIA",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "JUNIOR AGUIAR",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "OSVALTE BOVONI",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "GISLAINE BERNARDES",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "JCM ARQUITETURA (JULIANA CARONI)",
+      "seller": "Jenifer",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CAMILA CAVESAN",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CAROL POSTI",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CLARISSA MENDONÇA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "LUCAS DAMASCENO",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "ROBERTA AVELAR",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "SANDRA HAYEK",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "THIAGO EMERICH",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "JULIANA FARIA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "BRUNA CAMPANELLI",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CLAUDIA BRAGA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "DENISE ZOLLA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "FERNANDA RIBEIRO",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "PATRICIA SANTOS",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CELINA MOLINARI",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "AIGON AFONSO",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "LOFFTH ARQUITETURA (JHENIFFER SOARES)",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "ARDUO ARQUITETURA (SNOW, RAFAEL)",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "GISLAINE MATTA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "HOMY ARQUITETURA (MARIA FERNANDA)",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "LAYDSOM MARRA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "NÍVEL ARQUITETURA (JOÃO OTAVIO)",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "RUAN MIELE (UMA PASSO)",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "LEDER FERREIRA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CASSIO 44 ARQ",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "LIGIA TOTA",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "MARCELO LANFREDI",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "BRUNA MARTINS",
+      "seller": "Nicole",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "DIAMOND",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "DANILO CASSIANO",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "EDUARDO REZENDE ENG",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "OSCALINO",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "RODRIGO BURIOSE",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "SERGIO FACCI",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "MAICON ROSSI",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "CERRADINHO",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "DENILSON PRETO",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "HENRIQUE SARAVALLI",
+      "seller": "Reginaldo",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "VINICIUS DIAN",
+      "seller": "Sol",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "ALINE CAMARGO",
+      "seller": "Sol",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "JULIANA WAGNER",
+      "seller": "Sol",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "MARCIO ARAUJO",
+      "seller": "Sol",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "VALERIA CAPUSSO",
+      "seller": "Sol",
+      "source": "AGENDA MENINAS"
+    },
+    {
+      "partner_name": "PROSPECÇÃO RENAN",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "FABIANO HAYASAKI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "BLUE CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "JARBAS BELOTTI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "SOUZA MARIA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "TÉKHTON",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "PROARQ",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "ALESSANDRA BARROS",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "GRT CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "AYBA CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "IVO GAMBIRASI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "MARIANA MARAN",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "VOLUME ENGENHARIA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "ALINE CARARETO",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "BACURI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "IVAN SMOCKEL",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "ANGELO E FAVERO",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "BIA GADIA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "DANILO HERCULANO",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "LAHIS CHAIM",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "JEFERSSON NYL",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "JULIO LOPES",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "CCON CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "CAMILA STRANG",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "WALTER",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "NUCASA CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "GEDIELSON",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "ARIANA BASTOS",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "LASA EMPREEND",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "GARCIA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "KELLY BOLDRINI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "THIAGO BACHEGA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "SAZO CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "ALEXANDRE CAROTINI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "RAQUEL ESTEVES",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "RENATA HOTZ",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "JANELA ARQUITETOS",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "FRANK MANCINI",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "CONCAF",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "JF BRICKS",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "YVES SARAIVA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "RITA RAMOS",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "ROGERIO CASSEB",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "VERITAS EMPREEND",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    },
+    {
+      "partner_name": "PRISMA CONSTRUTORA",
+      "seller": "Renan",
+      "source": "AGENDA RENAN"
+    }
+  ],
+  "summary": {
+    "partner_count": 139,
+    "sales_count": 493,
+    "total_sales": 66021490.93,
+    "sales_by_year": {
+      "2022": 11789400.0,
+      "2023": 13407000.0,
+      "2024": 15165500.0,
+      "2025": 15050600.0,
+      "2026": 10608990.93
+    },
+    "portfolio_by_seller": {
+      "Jenifer": 12,
+      "Nicole": 27,
+      "Reginaldo": 10,
+      "Sol": 5,
+      "Renan": 45
+    }
+  }
+}

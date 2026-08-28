@@ -1,0 +1,51 @@
+VITRAL INTELLIGENCE — PUBLICAÇÃO FINAL NO VERCEL
+================================================
+
+USE SOMENTE ESTE PACOTE FINAL.
+Ele NÃO usa Docker.
+
+ETAPA 1 — PUBLICAR O APP
+1. No Vercel, crie um NOVO projeto pelo Vercel Drop (ou substitua o código do projeto atual).
+2. Envie o conteúdo deste ZIP.
+3. Não escolha framework manualmente e não adicione Build Command.
+4. O projeto usa main.py + vercel.json para publicar FastAPI diretamente na raiz (/).
+5. Clique em Deploy.
+
+RESULTADO ESPERADO DA PRIMEIRA PUBLICAÇÃO
+- Build/Deployment deve ficar Ready.
+- Ao abrir a URL antes de conectar o Supabase, o Vitral Intelligence pode pedir apenas o banco. Depois que o Supabase estiver conectado, nenhuma variável manual é necessária para homologação.
+
+ETAPA 2 — CONECTAR BANCO
+1. Abra o projeto no Vercel.
+2. Vá em Storage / Marketplace.
+3. Instale/conecte Supabase ao MESMO projeto.
+4. Crie o recurso PostgreSQL.
+5. Confirme que o projeto recebeu POSTGRES_URL nas Environment Variables. Pronto: não é necessário criar APP_SECRET, APP_ENV ou COOKIE_SECURE para homologação.
+
+ETAPA 3 — VARIÁVEIS
+Em Settings > Environment Variables, crie:
+
+
+Aplique para Production (e Preview também se desejar testar previews).
+Nunca publique POSTGRES_URL ou outras credenciais do banco no código/GitHub. APP_SECRET é opcional e, se usado, deve ficar apenas nas Environment Variables.
+
+ETAPA 4 — REDEPLOY
+1. Volte em Deployments.
+2. Redeploy da versão mais recente.
+3. Abra a URL *.vercel.app.
+4. O primeiro acesso deve redirecionar para /setup.
+5. Crie o Administrador Master.
+
+TESTE FINAL
+- Dashboard abre.
+- Histórico de 493 vendas está disponível.
+- Lance 1 visita de teste.
+- Lance 1 venda manual de teste.
+- Abra em outro navegador/computador e confirme que os dados são os mesmos.
+- Faça um novo Redeploy e confirme que os lançamentos permanecem (PostgreSQL).
+
+SE DER ERRO
+Não altere configurações aleatoriamente. Copie ou fotografe:
+- mensagem principal do Deployment
+- últimas ~30 linhas do Build Log ou Runtime Log
+E envie no chat.

@@ -1,0 +1,31 @@
+VITRAL INTELLIGENCE — VERCEL FINAL
+
+PADRÃO DE PUBLICAÇÃO
+- Vercel native Python/FastAPI (sem Docker)
+- Entrada explícita: main.py
+- Rota do serviço: /
+- PostgreSQL persistente via Supabase/Vercel Marketplace
+- GitHub privado recomendado para versões futuras
+
+DADOS INICIAIS
+- 493 vendas históricas importadas
+- 139 parceiros identificados nas fontes da planilha
+- 99 vínculos atuais de carteira
+- 40 parceiros sem carteira explícita mantidos como pendência, sem atribuição inventada
+
+MÓDULOS
+- Dashboard executivo
+- Carteira
+- Visitas
+- Parceiros
+- Vendas manuais
+- RD Station preparado, mas desligado na fase 1
+- Painel de Controle
+- Auditoria
+
+SEGURANÇA
+- APP_SECRET opcional no Vercel; quando ausente, a sessão usa segredo derivado por SHA-256 da credencial PostgreSQL gerenciada
+- PostgreSQL obrigatório no Vercel
+- Cookies HTTPS em Vercel
+- Seed inicial protegido por advisory lock no PostgreSQL
+- Perfis admin / manager / seller / viewer

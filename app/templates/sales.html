@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Vendas · Vitral Intelligence{% endblock %}
+{% block heading %}Vendas realizadas{% endblock %}
+{% block content %}
+{% if user.role in ['admin','manager','seller'] %}
+<details class="sale-entry card">
+  <summary>Lançar nova venda manual</summary>
+  <form method="post" action="/sales" class="sale-form">
+    <div class="form-grid">
+      <label>Data do contrato<input type="date" name="contract_date" value="{{ now.strftime('%Y-%m-%d') }}" required></label>
+      <label>Cliente<input name="client_name" placeholder="Nome do cliente / obra" required></label>
+      <label>Cidade<input name="city" placeholder="Cidade"></label>
+      <label>Parceiro / arquiteto<select name="partner_id"><option value="">Sem parceiro vinculado</option>{% for p in partners %}<option value="{{p.id}}">{{p.canonical_name}}</option>{% endfor %}</select></label>
+      <label>Valor da venda (R$)<input type="number" min="0" step="0.01" name="value" placeholder="0,00" required></label>
+      <div class="actions"><button class="btn primary" type="submit">Registrar venda</button></div>
+    </div>
+    <p class="muted">Classificação, cor e segmento são congelados automaticamente conforme o cadastro do parceiro na data do lançamento. O registro fica identificado como manual e entra na auditoria.</p>
+  </form>
+</details>
+{% endif %}
+
+<div class="toolbar card"><form method="get" class="filters inline grow"><label>Ano<input type="number" name="year" value="{{year}}"></label><label>Mês<input type="number" name="month" min="1" max="12" value="{{month or ''}}" placeholder="Todos"></label><label class="search">Cliente/cidade<input name="q" value="{{q}}"></label><label>Parceiro<select name="partner_id"><option value="">Todos</option>{% for p in partners %}<option value="{{p.id}}" {{'selected' if partner_id==p.id else ''}}>{{p.canonical_name}}</option>{% endfor %}</select></label><button class="btn">Filtrar</button></form></div>
+<div class="summary-strip card"><div><small>REGISTROS EXIBIDOS</small><strong>{{items|length}}</strong></div><div><small>VALOR</small><strong>{{total|brl}}</strong></div><div><small>FONTE</small><strong>Vendas efetivadas</strong></div></div>
+<div class="card panel"><div class="table-wrap"><table><thead><tr><th>Data</th><th>Cliente</th><th>Cidade</th><th>Parceiro</th><th>Segmento</th><th>Classe</th><th>Origem</th><th>Valor</th></tr></thead><tbody>{% for s in items %}<tr><td>{{s.contract_date|datebr}}</td><td><strong>{{s.client_name}}</strong></td><td>{{s.city or '—'}}</td><td>{% if s.partner %}<a class="table-link" href="/partners/{{s.partner.id}}">{{s.partner.canonical_name}}</a>{% else %}—{% endif %}</td><td>{{s.segment_snapshot or '—'}}</td><td>{{s.classification_snapshot or '—'}}</td><td><span class="source-tag {{ 'manual' if s.source == 'manual' else 'excel' }}">{{ 'Manual' if s.source == 'manual' else 'Histórico' }}</span></td><td><strong>{{s.value|brl}}</strong></td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}

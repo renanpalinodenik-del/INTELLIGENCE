@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{{p.canonical_name}} · Vitral Intelligence{% endblock %}
+{% block heading %}{{p.canonical_name}}{% endblock %}
+{% block content %}
+<div class="profile-head card"><div><div class="chips"><span class="pill">{{p.segment or 'SEM SEGMENTO'}}</span><span class="pill cfill{{p.classification or 0}}">CLASSE {{p.classification or '—'}} · {{p.color or '—'}}</span></div><p>{{p.city or 'Cidade não informada'}} · Cadência recomendada {{p.visit_cadence_days}} dias</p></div><div class="profile-value"><small>VENDAS HISTÓRICAS</small><strong>{{total_sales|brl}}</strong></div></div>
+<div class="grid-2">
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">IDENTIDADE</span><h2>Cadastro e aliases</h2></div></div>
+{% if user.role in ['admin','manager'] %}<form method="post" action="/partners/{{p.id}}/edit" class="form-grid">
+<label class="full">Nome canônico<input name="canonical_name" value="{{p.canonical_name}}" required></label><label>Cidade<input name="city" value="{{p.city or ''}}"></label><label>Segmento<input name="segment" value="{{p.segment or ''}}"></label><label>Classificação<select name="classification">{% for n in [4,3,2,1] %}<option value="{{n}}" {{'selected' if p.classification==n else ''}}>{{n}}</option>{% endfor %}</select></label><label>Cadência (dias)<input type="number" name="cadence" value="{{p.visit_cadence_days}}" min="1"></label><div class="full"><button class="btn">Salvar cadastro</button></div></form>{% endif %}
+<div class="alias-list">{% for a in aliases %}<div><span>{{a.alias}}</span><small>{{a.source}}</small></div>{% endfor %}</div></div>
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">CARTEIRA</span><h2>Histórico de responsáveis</h2></div></div><div class="timeline">{% for a,s in assignments %}<div class="timeline-item"><i></i><div><strong>{{s.name}}</strong><span>{{a.effective_from|datebr}} → {% if a.effective_to %}{{a.effective_to|datebr}}{% else %}atual{% endif %}</span><small>{{a.source}}{% if a.notes %} · {{a.notes}}{% endif %}</small></div></div>{% endfor %}</div></div>
+</div>
+<div class="grid-2">
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">RELACIONAMENTO</span><h2>Últimas visitas</h2></div></div><div class="timeline">{% for v,s in visits %}<div class="timeline-item"><i></i><div><strong>{{v.occurred_at.strftime('%d/%m/%Y')}} · {{s.name}}</strong><span>{{v.visit_type}} · {{v.status}}</span><small>{{v.notes or 'Sem observação'}}</small></div></div>{% else %}<div class="empty">Ainda não há visitas registradas.</div>{% endfor %}</div></div>
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">RD STATION</span><h2>Projetos vinculados</h2></div></div><div class="timeline">{% for d in deals %}<div class="timeline-item"><i></i><div><strong>{{d.title or d.external_id}}</strong><span>{{d.created_at_rd|datebr}} · {{d.status or 'status não informado'}}</span><small>{% if d.amount %}{{d.amount|brl}}{% else %}Valor não informado{% endif %}</small></div></div>{% else %}<div class="empty">Nenhum projeto do RD vinculado ainda.</div>{% endfor %}</div></div>
+</div>
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">VENDAS REALIZADAS</span><h2>Histórico</h2></div></div><div class="table-wrap"><table><thead><tr><th>Data</th><th>Cliente</th><th>Cidade</th><th>Valor</th><th>Origem</th></tr></thead><tbody>{% for s in sales %}<tr><td>{{s.contract_date|datebr}}</td><td>{{s.client_name}}</td><td>{{s.city}}</td><td><strong>{{s.value|brl}}</strong></td><td>{{s.source}}</td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}

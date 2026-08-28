@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Carteiras · Vitral Intelligence{% endblock %}
+{% block heading %}Carteiras e cobertura{% endblock %}
+{% block content %}
+<div class="toolbar card"><form method="get" class="filters inline">
+<label>Ano<input type="number" name="year" value="{{year}}"></label><label>Mês<input type="number" name="month" min="1" max="12" value="{{month}}"></label>
+{% if user.role != 'seller' %}<label>Responsável<select name="staff_id"><option value="">Todos</option>{% for s in staff %}<option value="{{s.id}}" {{'selected' if staff_id==s.id else ''}}>{{s.name}}</option>{% endfor %}</select></label>{% endif %}
+<label>Leitura<select name="status"><option value="all" {{'selected' if status=='all' else ''}}>Toda carteira</option><option value="visited" {{'selected' if status=='visited' else ''}}>Visitados no mês</option><option value="not_visited" {{'selected' if status=='not_visited' else ''}}>Não visitados</option><option value="overdue" {{'selected' if status=='overdue' else ''}}>Visita atrasada</option></select></label><button class="btn">Aplicar</button></form></div>
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">{{rows|length}} REGISTROS</span><h2>Matriz da carteira</h2></div><span class="hint">Prioridade é transparente: classificação + atraso de visita + inatividade</span></div>
+<div class="table-wrap"><table><thead><tr><th>Parceiro</th><th>Responsável</th><th>Classe</th><th>Última visita</th><th>Dias</th><th>Mês</th><th>Vendas {{year}}</th><th>Última venda</th><th>Prioridade</th><th></th></tr></thead><tbody>
+{% for r in rows %}<tr><td><strong>{{r.partner.canonical_name}}</strong><small class="cell-sub">{{r.partner.city or 'Cidade não informada'}}</small></td><td>{{r.staff.name}}</td><td><span class="class-dot c{{r.partner.classification or 0}}"></span>{{r.partner.classification or '—'}} · {{r.partner.color or '—'}}</td><td>{{r.last_visit|datebr}}</td><td>{% if r.days_since_visit is none %}<span class="pill bad">Nunca</span>{% else %}{{r.days_since_visit}}{% endif %}</td><td>{% if r.visited_month %}<span class="pill good">Visitado</span>{% else %}<span class="pill bad">Pendente</span>{% endif %}</td><td>{{r.ytd_sales|brl}}</td><td>{{r.last_sale|datebr}}</td><td><div class="priority"><div style="width:{{r.priority}}%"></div></div><small>{{r.priority}}/100</small></td><td><a class="icon-link" href="/partners/{{r.partner.id}}">Abrir →</a></td></tr>{% endfor %}
+</tbody></table></div></div>
+{% endblock %}

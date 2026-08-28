@@ -1,0 +1,12 @@
+VITRAL INTELLIGENCE — VERCEL/SUPABASE SERVERLESS FIX
+
+Correções principais:
+- remove advisory lock incompatível com Supabase transaction pooler
+- usa POSTGRES_URL_NON_POOLING para inicialização quando disponível
+- mantém POSTGRES_URL (transaction pooler) para tráfego serverless
+- remove parâmetros de URL específicos do provedor que psycopg não entende
+- desliga prepared statements no transaction pooler
+- uma falha de inicialização não derruba mais a Function; aparece diagnóstico Vitral
+
+Publicação: substituir os arquivos do repositório GitHub e fazer Commit na main.
+Não alterar Supabase nem Environment Variables.

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Parceiros · Vitral Intelligence{% endblock %}
+{% block heading %}Parceiros{% endblock %}
+{% block content %}
+<div class="toolbar card"><form method="get" class="filters inline grow">
+<label class="search">Buscar<input name="q" value="{{q}}" placeholder="Nome do arquiteto, escritório, construtora..."></label>
+<label>Classificação<select name="classification"><option value="">Todas</option>{% for n in [4,3,2,1] %}<option value="{{n}}" {{'selected' if classification==n else ''}}>{{n}}</option>{% endfor %}</select></label>
+<label>Responsável<select name="staff_id"><option value="">Todos</option>{% for s in staff %}<option value="{{s.id}}" {{'selected' if staff_id==s.id else ''}}>{{s.name}}</option>{% endfor %}</select></label>
+<button class="btn">Filtrar</button></form></div>
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">CADASTRO MESTRE</span><h2>{{items|length}} parceiros</h2></div><span class="hint">Nome canônico + aliases preservam o histórico</span></div>
+<div class="table-wrap"><table><thead><tr><th>Parceiro</th><th>Segmento</th><th>Cidade</th><th>Classificação</th><th>Cadência</th><th></th></tr></thead><tbody>
+{% for p in items %}<tr><td><strong>{{p.canonical_name}}</strong></td><td>{{p.segment or '—'}}</td><td>{{p.city or '—'}}</td><td><span class="class-dot c{{p.classification or 0}}"></span>{{p.classification or '—'}} · {{p.color or '—'}}</td><td>{{p.visit_cadence_days}} dias</td><td><a class="icon-link" href="/partners/{{p.id}}">Perfil →</a></td></tr>{% endfor %}
+</tbody></table></div></div>
+{% endblock %}

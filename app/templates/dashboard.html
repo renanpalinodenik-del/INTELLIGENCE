@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Visão executiva · Vitral Intelligence{% endblock %}
+{% block heading %}Visão executiva{% endblock %}
+{% block content %}
+<div class="toolbar card">
+  <form method="get" class="filters inline">
+    <label>Ano<input type="number" name="year" value="{{ year }}" min="2020" max="2100"></label>
+    <label>Mês<select name="month">{% for m,n in [(1,'Jan'),(2,'Fev'),(3,'Mar'),(4,'Abr'),(5,'Mai'),(6,'Jun'),(7,'Jul'),(8,'Ago'),(9,'Set'),(10,'Out'),(11,'Nov'),(12,'Dez')] %}<option value="{{m}}" {{ 'selected' if month==m else '' }}>{{n}}</option>{% endfor %}</select></label>
+    {% if user.role != 'seller' %}<label>Responsável<select name="staff_id"><option value="">Todos</option>{% for s in staff %}<option value="{{s.id}}" {{ 'selected' if staff_id==s.id else '' }}>{{s.name}}</option>{% endfor %}</select></label>{% endif %}
+    <button class="btn" type="submit">Aplicar</button>
+  </form>
+  <div class="smart-note"><span>✦</span><div><strong>Leitura inteligente</strong><small>Visita só gera crédito se o projeto chegar depois dela, no mesmo mês ou no mês seguinte.</small></div></div>
+</div>
+
+<div class="kpi-grid">
+  <div class="kpi card"><span>Vendas no mês</span><strong>{{ metrics.month_revenue|brl }}</strong><small>{{ metrics.month_sales_count }} contratos</small></div>
+  <div class="kpi card"><span>Vendas no ano</span><strong>{{ metrics.ytd_revenue|brl }}</strong><small>Base de vendas realizadas</small></div>
+  <div class="kpi card"><span>Visitas no mês</span><strong>{{ metrics.visits_count }}</strong><small>{{ metrics.unique_visited }} parceiros únicos</small></div>
+  <div class="kpi card"><span>Cobertura da carteira</span><strong>{{ metrics.coverage_pct|pct }}</strong><small>{{ metrics.not_visited }} ainda não visitados</small></div>
+  <div class="kpi card accent"><span>Projetos pós-visita</span><strong>{{ metrics.attributed_deals }}</strong><small>{{ metrics.same_month_projects }} no mês · {{ metrics.next_month_projects }} no seguinte</small></div>
+  <div class="kpi card"><span>Efetividade da visita</span><strong>{{ metrics.visit_effectiveness_pct|pct }}</strong><small>Visitados que geraram projeto</small></div>
+</div>
+
+<div class="grid-2">
+  <div class="card panel"><div class="panel-head"><div><span class="eyebrow">HISTÓRICO</span><h2>Vendas por ano</h2></div></div>
+    <div class="bars">
+      {% set maxv = sales_by_year|map(attribute=1)|max if sales_by_year else 1 %}
+      {% for y,v in sales_by_year %}<div class="bar-row"><span>{{ y }}</span><div class="bar-track"><div class="bar-fill" style="width:{{ (v/maxv*100)|round(1) }}%"></div></div><strong>{{ v|brl }}</strong></div>{% endfor %}
+    </div>
+  </div>
+  <div class="card panel"><div class="panel-head"><div><span class="eyebrow">ANO {{year}}</span><h2>Top parceiros</h2></div></div>
+    <div class="rank-list">{% for name,total in top_partners %}<div class="rank-item"><span class="rank-num">{{ loop.index }}</span><div><strong>{{ name }}</strong><small>{{ total|brl }}</small></div></div>{% endfor %}</div>
+  </div>
+</div>
+
+{% if scorecards %}
+<div class="card panel"><div class="panel-head"><div><span class="eyebrow">TIME</span><h2>Scorecard comercial</h2></div><span class="hint">atividade + cobertura + resposta</span></div>
+<div class="table-wrap"><table><thead><tr><th>Responsável</th><th>Carteira</th><th>Visitas</th><th>Únicos</th><th>Cobertura</th><th>Não visitados</th><th>Projetos pós-visita</th><th>Efetividade</th><th>Vendas mês</th></tr></thead><tbody>
+{% for r in scorecards %}<tr><td><strong>{{r.staff.name}}</strong></td><td>{{r.portfolio_size}}</td><td>{{r.visits_count}}{% if r.target and r.target.visit_target %}<small class="cell-sub">meta {{r.target.visit_target}}</small>{% endif %}</td><td>{{r.unique_visited}}</td><td><span class="pill {{ 'good' if r.coverage_pct>=80 else 'warn' if r.coverage_pct>=50 else 'bad' }}">{{r.coverage_pct|pct}}</span>{% if r.target and r.target.coverage_target_pct %}<small class="cell-sub">meta {{r.target.coverage_target_pct|pct}}</small>{% endif %}</td><td>{{r.not_visited}}</td><td>{{r.attributed_deals}}{% if r.target and r.target.project_target %}<small class="cell-sub">meta {{r.target.project_target}}</small>{% endif %}</td><td>{{r.visit_effectiveness_pct|pct}}</td><td>{{r.month_revenue|brl}}{% if r.target and r.target.sales_target %}<small class="cell-sub">meta {{r.target.sales_target|brl}}</small>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div></div>
+{% endif %}
+{% endblock %}
